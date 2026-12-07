@@ -1,5 +1,175 @@
 [
   {
+    "id": "y2ppBniiGkk",
+    "company": "anthropic",
+    "category": "anthropic",
+    "title": "You Don't Want to Be a Design Engineer",
+    "description": "Mehmet Baytaş, Creative Director at Moment, on the most coveted role in software right now, and why most of the designers asking him about it are better off not taking it.\n\nAbout a hundred people slid into his DMs this year asking how to become a design engineer. This talk is what he tells them.\n\nWhere the role actually came from, why it crystallized now rather than five years ago, and an unglamorous walk through one real day on the job. Then a different question: if the skills in the job postings are not a moat, what is?\n\nFor designers considering the jump, engineers curious about the other side, and anyone hiring for this role.\n\nABOUT THE SPEAKER\nMehmet Baytaş is Creative Director at Moment, previously at Attio. He writes and podcasts at Design Discipline.\nTalk page: https://www.hatchconference.com/agenda/you-don-t-want-to-be-a-design-engineer\n\nABOUT HATCH CONFERENCE\nHatch is the premier conference for experienced designers and UXers in Europe. 600+ designers gathered at Silent Green in Berlin from 16 to 18 September 2026. The 2027 edition takes place 15 to 17 September at Tempelhof Airport. Attendance is by invitation.\n\nApply for an invite: https://hatchconference.com/invite?utm_source=youtube&utm_campaign=hatch2027\n\n#DesignEngineering #ProductDesign #DesignCareers",
+    "channelTitle": "Hatch Conference",
+    "publishDate": "2026-12-07T06:00:00Z",
+    "duration": "PT20M47S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/y2ppBniiGkk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Jenny Wen"
+  },
+  {
+    "id": "oXqDllZfe5g",
+    "company": "openai",
+    "category": "openai",
+    "title": "Sam Altman on Why The Future is Getting Harder to Predict",
+    "description": "Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singularity, and the strangest part may be the mismatch between machines working at machine speed and society adapting at human speed.\n\nSam joins a16z co-founder Ben Horowitz and Erik Torenberg to discuss why rapidly improving math capabilities have changed his thinking about cryptography and recursive self-improvement, and why he believes there may need to be limits on how much smarter AI can become relative to humans.\n\nThey also get into swarms of thousands of agents, scientific discovery, robotics, the future of work and companies, and why Sam thinks the coming transformation may look more like a new Renaissance than another Industrial Revolution. \n\nTimestamps:\n00:00 Intro\n01:15 Why AI is forcing new encryption\n05:13 Why OpenAI wants a cap on AI intelligence\n09:00 Should labs slow down self-improving AI?\n17:45 AI's surprise year in math\n20:04 Next up: biology and a new Renaissance\n26:43 What our kids won't believe we put up with\n30:20 Why no one can see 3 years ahead\n32:02 Agent swarms and AI's biggest users\n39:33 Robotics, and not going crazy\n42:55 Why Americans are down on AI\n\nResources:\nFollow Sam Altman on X: https://x.com/sama\nFollow Ben Horowitz on X: https://x.com/bhorowitz\nFollow Erik Torenberg on X: https://x.com/eriktorenberg\n\nStay Updated:\nIf you enjoyed this episode, be sure to like, subscribe, and share with your friends!\n\nFind a16z on X: https://twitter.com/a16z\nFind a16z on LinkedIn: https://www.linkedin.com/company/a16z\n\nListen to the a16z Show on Spotify: https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX\n\nListen to the a16z Show on Apple Podcasts: https://podcasts.apple.com/us/podcast/a16z-podcast/id842818711\n\nPlease note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed.\n\nFor more details please see http://a16z.com/disclosures.",
+    "channelTitle": "a16z",
+    "publishDate": "2026-12-06T16:13:59Z",
+    "duration": "PT46M30S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/oXqDllZfe5g/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Sam Altman"
+  },
+  {
+    "id": "FwjHkC8nA7E",
+    "company": "cursor",
+    "category": "cursor",
+    "title": "Students Made a Code Editor. SpaceX Bought It",
+    "description": "In January 2022, Michael Truell posted an email-writing assistant called Cursor online. Just over a year later, he launched something completely different under the same name: an AI code editor. In August 2026, SpaceX bought Anysphere, the company behind Cursor, in a deal that valued it at $60 billion. And on 30 November 2026, SpaceX retired the Cursor name: the editor is now called Grok Build.\n\nBut why did four friends from MIT build a whole editor when Microsoft already had VS Code, GitHub and Copilot? And what did they have to do better to make developers switch the tool they spend all day in?\n\nIn this video:\n- why the team first tried to build AI for designing parts in CAD, and what made them drop it\n- what building in public is, and why a few weeks inside an industry can tell you more than six months of interviews\n- why they built their own editor instead of a plugin, and why they based it on VS Code\n- where the sudden traffic from China came from in the first months after launch\n- how a small team competed with Microsoft, which had GitHub, VS Code and Copilot\n- three questions worth asking yourself when you work on your own product\n\nI'm Karol Gałan, and Codeflo is my own company, so a quick plug: at Codeflo we help companies adopt AI and build better digital products. If you want to check whether your product solves the right problem, or speed up your processes with AI, book a free call:\n👉 https://calendly.com/galan-codeflo/codeflo-free-consultation\n\nKarol on LinkedIn: https://www.linkedin.com/in/karolgalan/\n\n🎬 The Slack episode I mention in the video: Pivots #1 (on the channel)\n\n🔎 Sources\n- Michael Truell on Hacker News, January 2022 (email assistant): https://news.ycombinator.com/item?id=30011965\n- Michael Truell on Hacker News, March 2023 (Cursor editor): https://news.ycombinator.com/item?id=35285047\n- Lenny's Podcast with Michael Truell: https://www.youtube.com/watch?v=En5cSXgGvZM\n- Lex Fridman Podcast #447 with the Cursor team: https://www.youtube.com/watch?v=oFfVt3S51T4\n- Ryo Lu, Cursor's head of design, on working without a separate PM: https://www.youtube.com/watch?v=bdh8k6DyKxE\n- Michael Truell on why developers switch editors: https://www.youtube.com/watch?v=deMrq2uzRKA\n- GitHub, Copilot announcement (June 2021): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/\n- OpenAI, \"Scaling Laws for Neural Language Models\" (2020): https://openai.com/index/scaling-laws-for-neural-language-models/\n- VS Code, final inline completions API (2022): https://github.com/microsoft/vscode-discussions/discussions/26\n- Aman Sanger, \"More problems\" (Cursor blog, May 2024): https://cursor.com/blog/problems-2024\n- Cursor, \"Editing Files at 1000 Tokens per Second\" (May 2024): https://cursor.com/blog/instant-apply\n- Chinese-language guide to GPT-4 in Cursor (March 2023): https://www.ruyut.com/2023/03/gpt-4-cursor.html\n- Nielsen Norman Group, \"Consistency and Standards\" heuristic: https://www.nngroup.com/articles/consistency-and-standards/\n- The Pragmatic Engineer, survey on favourite IDEs (November 2024): https://blog.pragmaticengineer.com/ide-that-software-engineers-love/\n- GitHub Universe 2024 keynote: https://www.youtube.com/watch?v=dSf8QOjazrQ\n- GitHub, Copilot Edits and agent mode (February 2025): https://github.blog/news-insights/product-news/github-copilot-the-agent-awakens/\n- Windsurf editor launch (November 2024): https://devin.ai/blog/windsurf-launch\n- Microsoft, FY25 Q3 earnings call (15M+ Copilot users): https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/TranscriptFY25Q3\n- Microsoft completes GitHub acquisition (2018): https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/\n- Cursor, Series B (January 2025): https://cursor.com/blog/series-b\n- SpaceX, Form 8-K (August 2026): https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm\n- Cursor, \"Joining SpaceX\" (August 2026): https://cursor.com/blog/joining-spacex\n- The New Stack, SpaceX renames Cursor to Grok Build (December 2026): https://thenewstack.io/spacex-cursor-grok-build/\n\nPivots is a series about companies that found out their real product, user or market was somewhere other than they thought. Which company should I take apart next? Tell me in the comments and subscribe.\n\n🎬 Production: SEQVOIA MEDIA, seqvoia.pl\n\nCursor and Grok Build are trademarks of their respective owners. This video is an independent analysis and is not affiliated with, sponsored or endorsed by Cursor, Anysphere, SpaceX, GitHub or Microsoft.\n\n#Cursor #GrokBuild #SpaceX",
+    "channelTitle": "Karol Galan",
+    "publishDate": "2026-12-04T13:21:49Z",
+    "duration": "PT26M12S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/FwjHkC8nA7E/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Michael Truell"
+  },
+  {
+    "id": "6QIH8MlYF00",
+    "company": "openai",
+    "category": "openai",
+    "title": "OpenAI CEO Sam Altman: The Full Story (Documentary)",
+    "description": "Sam Altman: the full story, told as much as possible in Altman's own words — from the beginning to 2026.\n\nHow did a St. Louis kid who sold a failing location app become the man asking the world to hand him superintelligence — and what does the record actually show about whether he can be trusted?\n\nCHAPTERS\n0:00 Intro\n13:26 Title\n13:29 Act I: The Suburb and the Machine\n16:27 Act I: Betting on People\n19:51 Act I: The Machine\n27:10 Act I: The Trust Question\n31:04 Act II: The Billion-Dollar Pledge\n34:51 Act II: The Fastest Product in History\n38:47 Act II: The World Tour and the Senate\n41:41 Act II: Five Days in November\n44:40 Act II: The Trust Question\n51:23 Act II: The Record\n53:15 Act III: The Review That Reinstated Without Exonerating\n57:10 Act III: The NDA and the Equity Fight\n59:46 Act III: The Departures and the Voice\n1:02:53 Act III: The Lawsuits and the Sister's Case\n1:06:20 Act III: Stargate and the Trillion-Dollar Buildout\n1:16:25 Act III: No Equity, No Audited Books, and the 2026 Investigation\n1:22:13 Act III: GPT-6, One Billion Users, and the Trial That Ended on a Technicality\n1:25:55 Act III: The IPO He Keeps Postponing, and the Question He Still Will Not Answer\n\nThis documentary is built from real interviews, talks and news footage, used for commentary, criticism and education. The narration is a synthetic voice reading a script fact-checked against the public record; reported and alleged matters are attributed as such.\n\nWhat part of the story surprised you most? Tell us in the comments, and subscribe for more full-life documentaries.\n\nSOURCES (footage)\n- Sam Altman fired by OpenAI and hired by company's largest investor, Microsoft — CBS News (2023): https://youtu.be/3zJ3y2s5haI\n- OpenAI CEO Sam Altman testifies on AI competition before Senate committee — 5/8/2025 — CNBC Television (2025): https://youtu.be/jOqTg1W_F5Q\n- Team and Execution with Sam Altman (How to Start a Startup 2014: Lecture 2) — Y Combinator (2017): https://youtu.be/crMVJAf5TjA\n- A fireside chat with Sam Altman OpenAI CEO at Harvard University — Harvard Business School (2024): https://youtu.be/FVRHTWWEIz4\n- Why Sam Altman and Greg Brockman Say Humans Must Stay in Control of AI — The New York Times (2026): https://youtu.be/J5EA7QeBm8k\n- How OpenAI CEO Sam Altman applied to YC's FIRST Batch in 2005 — The Social Radars Podcast (2025): https://youtu.be/SCZGbXk1sXo\n- CrunchGear - SXSWi 2010: Q&A with Loopt Co-Founder/CEO Sam Altman  Pt 1 — Jay Donovan (2010): https://youtu.be/0W-uFiKpuRo\n- Loopt's Altman Says Groupon Partnership Looks Promising — Bloomberg Originals (2012): https://youtu.be/3i4TKW7Etz8\n- How Sam Altman became Y Combinator President — The Social Radars Podcast (2025): https://youtu.be/HeoxGLkrfbQ\n- Sam Altman on Choosing Projects, Creating Value, and Finding Purpose — Y Combinator (2018): https://youtu.be/uEl2KUZ3JWA\n- The Next Frontier: Sam Altman on the Future of A.I. and Society — New York Times Events (2024): https://youtu.be/tn0XpTAD_8Q\n- OpenAI CEO Sam Altman testifies during Senate hearing on AI oversight — 05/16/23 — CNBC Television (2023): https://youtu.be/fP5YdyjTfG0\n- The Possibilities of AI [Entire Talk] - Sam Altman (OpenAI) — Stanford eCorner (2024): https://youtu.be/GLKoDkbS1Cg\n- Sam Altman on Astra, AGI, and the future of OpenAI — Sources Podcast (2026): https://youtu.be/VeizK1M7V7E\n- OpenAI DevDay: Opening Keynote — OpenAI (2023): https://youtu.be/U9mJuUkhUzk\n- Sam Altman returns as OpenAI CEO less than a week after he was fired by board — CNBC Television (2023): https://youtu.be/MWGT5Il6aWw\n- BREAKING: Trump—Flanked By Larry Ellison, Sam Altman, & Masayoshi Son—Announces Project Stargate — Forbes Breaking News (2025): https://youtu.be/IYUoANr3cMo\n- Sam Altman on Sora, Energy, and Building an AI Empire — a16z (2025): https://youtu.be/JfE1Wun9xkk\n- Sam Altman Shows Me GPT 5... And What's Next — Cleo Abram (2025): https://youtu.be/hmtuvNfytjM\n- LIVE: Sam Altman speaks at BlackRock's US Infrastructure Summit — Reuters (2026): https://youtu.be/Wc3OSJ2_6CA\n- Altman on OpenAI's IPO Plans, AI Agent Dots, AI Security — Bloomberg Television (2026): https://youtu.be/nrl9mZntIzM",
+    "channelTitle": "AI.Creative.Studios",
+    "publishDate": "2026-12-03T14:15:48Z",
+    "duration": "PT1H31M36S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/6QIH8MlYF00/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Sam Altman"
+  },
+  {
+    "id": "Jm1cS1FqTK8",
+    "company": "openai",
+    "category": "openai",
+    "title": "Choice Buys Harvest Hosts, Hotel Loyalty Deals and Park Model Growth | MC Fireside Chats",
+    "description": "Rafael Correa of Blue Water Hospitality, Todd Wynne-Parry of Aramark and Scott Bahr of Cairn Consulting Group on hotel entry, park models and RV demand.\n\nBrian Searl hosts Rafael Correa of Blue Water Hospitality, Scott Bahr of Cairn Consulting Group, Simon Neal of Camp Map and Todd Wynne-Parry of Aramark for the final episode of 2026 with this group. The conversation covers trade show season, Choice Hotels buying Harvest Hosts, how Hilton, Hyatt and Marriott are entering outdoor hospitality without buying brand IP, the rise of park models, and whether short-term RV demand will ever return to pre-COVID growth.\n\nThe episode opens with trade show recaps. Rafael reports record attendance at OHCE for the second year in a row. Scott describes a more pragmatic, solution-seeking tone among owners, including one who said his year was terrible and he is looking into why. Simon explains that OHCE keeps improving while KOA tried a new format this year, mixing expo hours between sessions instead of running dedicated expo days, which produced unpredictable booth traffic, and that flight problems kept some campgrounds away.\n\nTodd, who was recently at the Lodging Conference in Phoenix, lays out his three phases of how lodging genres mature: outside innovators, first-mover money, then scaling through franchising. He argues outdoor hospitality has entered that third phase in a new way. Choice buying Harvest Hosts is really a purchase of a network and customer base, while Hilton with AutoCamp and Hyatt with Under Canvas license participation in their websites and loyalty programs without buying the IP. He shares that a general manager told him Hyatt bookings made up 60 percent of business in the first few months at the Columbia River Gorge Under Canvas, but that the market now wrongly believes Hyatt owns the brand. He calls Marriott's purchase of Postcard Cabins the anomaly, describing it as a fire sale where Marriott bought the debt and the IP while another group took the real estate and management.\n\nRafael shares that park models are the only RVIA category growing this year, and that at Blue Water 32 percent of sites are accommodations generating 46 percent of site revenue. He cites KOA convention figures showing short-term RV nights down 7.3 percent, long-term RV nights up 3.8 percent and deluxe cabin nights up 3.9 percent. Scott expects only very moderate growth in short-term RV stays, noting a 256 percent rise since 2019 in guests taking just one trip while frequent travelers decline, and warns the culture is in a non-outdoorsy phase of casual participants. Brian predicts short-term RV nights fall another 5 to 10 percent in 2027 but argues AI-driven digital fatigue will eventually push people back outdoors.\n\nThe episode closes with Rafael urging owners to join national and state associations, Simon calling for fact-finding missions between US and European operators, and discussion of a resurgence of young mom-and-pop owner-operators buying small parks from institutions.\n\nGuests: Rafael Correa (Blue Water Hospitality), Scott Bahr (Cairn Consulting Group), Simon Neal (CampMap), Todd Wynne-Parry (Horwath HTL)\n\nChapters\n0:00 Introductions and a Missing Guest\n3:45 OHCE and KOA Trade Show Recaps\n11:49 Todd Wynne-Parry Joins from Aramark\n14:07 Hotel Brands Enter a Third Phase\n19:50 Loyalty Deals Without Buying the IP\n26:51 Park Model Demand and RVIA Data\n33:30 Forecasting Short-Term RV Nights\n45:49 Is America Still an Outdoorsy Culture?\n56:41 Review Data and New Research Plans\n58:49 European Investment and Mom-and-Pop Comeback\n1:02:17 Final Thoughts and Association Membership\n\nListen to MC Fireside Chats as a podcast:\nApple Podcasts: https://podcasts.apple.com/us/podcast/mc-fireside-chats-an-outdoor-hospitality-podcast/id1550638548\nSpotify: https://open.spotify.com/show/7i7v5l1lwLQgFGpThdyk2U\nAmazon Music: https://music.amazon.com/podcasts/dfa337aa-07b0-4f53-b5ff-03a289a1cdc9/mc-fireside-chats-an-outdoor-hospitality-podcast",
+    "channelTitle": "Modern Campground",
+    "publishDate": "2026-12-03T08:43:49Z",
+    "duration": "PT1H8M22S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/Jm1cS1FqTK8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Jiayi Weng"
+  },
+  {
+    "id": "9WddkRWONDA",
+    "company": "google",
+    "category": "google",
+    "title": "Google DeepMind CEO Demis Hassabis: The Full Story (Documentary)",
+    "description": "Demis Hassabis: the full story, told as much as possible in Hassabis's own words — from the beginning to 2026.\n\nHow did a chess prodigy turn games into a way to test machine intelligence, and what held up when he took those ideas into science and public life?\n\nCHAPTERS\n0:00 Intro\n12:07 Title\n12:10 Act I: Family Roots and the Thinking Game\n15:18 Act I: The Machine Under the Board\n20:25 Act I: School, Bullfrog and Theme Park\n23:02 Act I: Queens' College and the Protein Question\n26:52 Act I: Lionhead, Elixir and the Interruption\n29:37 Act I: UCL: Memory, Imagination and the 2009 Doctorate\n33:02 Act II: Three Founders, One Mission\n38:06 Act II: Google, 2014\n43:25 Act II: One System, Dozens of Games\n49:12 Act II: Fan Hui, and the Decision to Play Lee Sedol\n55:13 Act II: Seoul, March 2016\n1:05:04 Act II: Ke Jie, Then AlphaGo Zero\n1:09:49 Act II: Royal Free and Streams\n1:14:26 Act III: The Blind Benchmark\n1:23:36 Act III: Two Hundred Million Structures\n1:29:14 Act III: Mergers and Models\n1:32:22 Act III: Recognition\n1:35:02 Act III: The Royal Free Case\n1:36:32 Act III: Chair and Chief Scientist\n1:40:46 Act III: What Remains to Be Tested\n\nThis documentary is built from real interviews, talks and news footage, used for commentary, criticism and education. The narration is a synthetic voice reading a script fact-checked against the public record; reported and alleged matters are attributed as such.\n\nWhat part of the story surprised you most? Tell us in the comments, and subscribe for more full-life documentaries.\n\nSOURCES (footage)\n- First reactions | Demis Hassabis, Nobel Prize in Chemistry 2024 | Telephone interview — Nobel Prize (2024): https://youtu.be/6Lm3_0JDn2U\n- Match 2 - Google DeepMind Challenge Match: Lee Sedol vs AlphaGo — Google DeepMind (2016): https://youtu.be/l-GsfyVCBu0\n- Demis Hassabis on BBC News — mindsportsolympiad (2014): https://youtu.be/hwKbJnszvXA\n- Computer teaches itself to play games - BBC News — BBC News (2015): https://youtu.be/nwx96e7qck0\n- Nobel Prize lecture: Demis Hassabis, Nobel Prize in Chemistry 2024 — Nobel Prize (2025): https://youtu.be/YtPaZsasmNA\n- Demis Hassabis was a chess prodigy | Lex Fridman Podcast Clips — Lex Clips (2022): https://youtu.be/-qDF3xnAtwQ\n- Demis Hassabis, Nobel Prize in Chemistry 2024: Official interview — Nobel Prize (2025): https://youtu.be/nkb4qEuxoJc\n- Demis Hassabis – Breaking the Wall to Mind Machines (FW2015) — Falling Walls Foundation (2016): https://youtu.be/XQezlHqSIQM\n- Accelerating Scientific Discovery with AI - lecture by Sir Demis Hassabis — CambridgeComputerLab (2025): https://youtu.be/hHooQmmzG4k\n- Black & White: Playing God With a Giant Cow — LGR (2019): https://youtu.be/qelivOEUZfY\n- Republic the Revolution-E3 2002 Footage — Evan Hanley (2023): https://youtu.be/e_HoLIZczxw\n- Evil Genius PC Trailer - Trailer — IGN (2011): https://youtu.be/4oFyQL0Wm7U\n- Republic: The Revolution (2003) - Official Trailer — Retro Game Trailers (2024): https://youtu.be/12MFHuOB3_w\n- NIPS 2015 Symposium: Brains, Minds and Machines (Demis Hassabis) — Google DeepMind (2017): https://youtu.be/a3Me-M_6tVY\n- AI pioneer Demis Hassabis’ Singapore connection | Lunch with Sumiko — The Straits Times (2025): https://youtu.be/dHaFYTe2qL8\n- Demis Hassabis, Alison Noble and Paul Nurse discuss the future of science with AI — Nobel Prize (2026): https://youtu.be/N8LEewvzmUA\n- Human AI is Decades Away, But We Need to Start the Debate Now | Demis Hassabis | Google Zeitgeist — Google Zeitgeist (2015): https://youtu.be/rbsqaJwpu6A\n- Artificial Intelligence and the Future | Demis Hassabis | RSA Replay — Royal Society of Arts (2016): https://youtu.be/i3lEG6aRGm8\n- “Games are a microcosm of real-world problems\" | Talk | VivaTech — VivaTech (2016): https://youtu.be/YrBZLP5heYI\n- AlphaGo - The Movie | Full award-winning documentary — Google DeepMind (2020): https://youtu.be/WXuK6gekU1Y\n- Tournament pitting Lee Se-dol against AlphaGo kicks off Wednesday — Arirang News (2016): https://youtu.be/SaLxdJqrzjg\n- Match 1 - Google DeepMind Challenge Match: Lee Sedol vs AlphaGo — Google DeepMind (2016): https://youtu.be/vFr3K2DORc8\n- Google's AI AlphaGo Is Beating Humanity At Its Own Games (HBO) — VICE News (2017): https://youtu.be/8dMFJpEGNLQ\n- The Future of Go Summit, Match Three: Ke Jie & AlphaGo — Google DeepMind (2017): https://youtu.be/ru0E7N0-kFE\n- The Future of Go Summit, Match One: Ke Jie & AlphaGo — Google DeepMind (2017): https://youtu.be/Z-HL5nppBnM\n- The Future of Go Summit: AlphaGo & Ke Jie match 1 moves analysis — Google DeepMind (2017): https://youtu.be/cupxZ2Mz6VI\n- DeepMind Health – how our Streams app is used at the Royal Free (with subtitles) — Google DeepMind (2017): https://youtu.be/2HIcloy_OYk\n(full source list in pinned comment)",
+    "channelTitle": "AI.Creative.Studios",
+    "publishDate": "2026-12-03T06:04:30Z",
+    "duration": "PT1H47M49S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/9WddkRWONDA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Demis Hassabis"
+  },
+  {
+    "id": "HW5ePq_blAA",
+    "company": "cursor",
+    "category": "cursor",
+    "title": "Cursor",
+    "description": "Season 01\nEpisode 03\n\n\n\n\n\n\n03\n\n\n\n\n\n\n\nCursor\n\n\n\n\n\n\nThe treadmill.\n\n\n\n\n\n\n\n\n\nA million to a billion in about two years.\n\n\n\n\n\n\nHow Cursor’s founders kept running on a treadmill they didn’t own.\n\n\n\n\n\n\nA machines.fm company deep dive · Season 1, episode 3\n\n\n\n\n\n\n\n\nFounded\n\n\n\n\n\n\n2022, as Anysphere\n\n\n\n\n\n\n\n\n\nFounders\n\n\n\n\n\n\nMichael Truell, Aman Sanger, Sualeh Asif & Arvid Lunnemark\n\n\n\n\n\n\n\n\n\nThe product\n\n\n\n\n\n\nA code editor rebuilt around AI\n\n\n\n\n\n\n\n\n\n\n\nListen to the episode \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nStats at a glance:\n\n\n\n\n\n\n\n\n\n\nJust over $1M\n\n\n\n\n\n\nAnnual recurring revenue at the October 2023 seed round, with five people.\n\n\n\n\n\n\n\n\n\nAbout 15 months\n\n\n\n\n\n\nFrom $1 million to $100 million in recurring revenue.\n\n\n\n\n\n\n\n\n\nThree\n\n\n\n\n\n\nSalespeople in early 2025, after a first $100 million with no sales team.\n\n\n\n\n\n\n\n\n\n$1 billion\n\n\n\n\n\n\nAnnualized revenue Cursor said it had crossed by November 2025.\n\n\n\n\n\n\n\n\n\nMore than 300\n\n\n\n\n\n\nPeople at Cursor by November 2025, up from about 30 that February.\n\n\n\n\n\n\n\n\n\n$60 billion\n\n\n\n\n\n\nSpaceX’s all-stock price for Cursor, agreed in June 2026.\n\n\n\n\n\n\n\n\n\nAbout 5%\n\n\n\n\n\n\nCursor user traffic served by OpenAI models, per Truell, when OpenAI moved to cut access.\n\n\n\n\n\n\n\n\n\n\n\n\nThe fast clock:\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\nGitHub Copilot arrives as a technical preview, in June.\n\n\n\n\n\n\n\n\n\n2022\n\n\n\n\n\n\nFour MIT graduates raise a $400,000 pre-seed and try two other ideas.\n\n\n\n\n\n\n\n\n\n2023\n\n\n\n\n\n\nCursor launches around March, alongside GPT-4. The seed round follows in October.\n\n\n\n\n\n\n\n\n\n2024\n\n\n\n\n\n\nCursor buys Supermaven, its first acquisition, in November.\n\n\n\n\n\n\n\n\n\n2025\n\n\n\n\n\n\nRecurring revenue passes $100 million in January and $1 billion by November.\n\n\n\n\n\n\n\n\n\n2026\n\n\n\n\n\n\nSpaceX buys Cursor for $60 billion. Two weeks after the deal closes, OpenAI moves to cut it off.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe back of the card\n\n\n\n\nThe moves behind the machine.\n\n\n\n\n\n\nTen decisions, bets and lucky breaks from Cursor’s early years. Each move, at a glance.\n\n\n\n\n\n\n\n\n\n\nBefore Cursor\n\n\n\n\nAn assistant bolted onto the editor.\n\n\n\n\n\n\nGitHub Copilot arrived as a technical preview in June 2021 and became a paid product a year later, at $10 a month. It was autocomplete for code. Microsoft owned both GitHub and VS Code, the editor about 73% of developers called their go-to by 2023, so GitHub could get the editor itself changed. In the founders’ view, Copilot then stopped moving.\n\n\n\n\n\n\nThree gaps: an editor that hadn’t changed much in years; an AI assistant bolted on as an add-on; and nobody building for a world where AI writes most of the code. Underneath, the scaling-law papers said models would keep getting better.\n\n\n\n\n\n\n\n\n\nThe founders\n\n\n\n\nA year in the desert.\n\n\n\n\n\n\nMichael Truell, Aman Sanger, Sualeh Asif and Arvid Lunnemark were friends from MIT who graduated in 2022. They started as “a solution in search of a problem,” with a $400,000 pre-seed in April 2022. One pair built Anysphere, a private messaging tool nobody would pay for. The other built a copilot for CAD and ran out of data. The company kept the name Anysphere.\n\n\n\n\n\n\n\n\nWalk into the crowded room\n\n\n\n\n\n\nAfter avoiding coding as too competitive, the founders admitted they were coders, not mechanical engineers. Crowded meant the market was real, and the ceiling was high enough to leap over the people already there.\n\n\n\n\n\n\n\nBuild for next year’s models\n\n\n\n\n\n\nAn early look at GPT-4 scored 85% on their test, and two founders independently concluded the IDE was the thing to build. The team planned for where model capability was going, not where it stood. They called it “follow the line.”\n\n\n\n\n\n\n\nThe whole editor, not a plugin\n\n\n\n\n\n\nA plugin is a tenant that can’t move walls. After trying to build an editor from scratch, they forked VS Code instead. The fork had real costs, but it let them change the interface in ways Microsoft wouldn’t allow.\n\n\n\n\n\n\n\nBuild for yourselves, ship it crude\n\n\n\n\n\n\nThe founders were the end users. Roughly three months from the first line of code, Cursor launched around March 2023, alongside GPT-4. The first users didn’t like it, but a few kept using it every day.\n\n\n\n\n\n\n\nLive like monks\n\n\n\n\n\n\nGrowth was slow through summer 2023. The team said no to loud user groups, growth sprints, events, networking and most hiring, and focused on the product. Word of mouth spread it, and an $8 million seed round arrived in October.\n\n\n\n\n\n\n\nShip half-finished, let users finish it\n\n\n\n\n\n\nCommand K and codebase indexing made growth take off. Copilot-plus-plus failed twice before user data trained the model that became Cursor Tab. The limit: the agent shipped only once the team was very confident.\n\n\n\n\n\n\n\nSmall models around the big ones\n\n\n\n\n\n\nCursor never expected to build its own models. But a fast Tab model, plus small models that search code and draft edits around the big lab models, ended up in every magic moment, in Truell’s words. The Supermaven deal was about speed.\n\n\n\n\n\n\n\nLet word of mouth sell\n\n\n\n\n\n\nThere were no salespeople until past $100 million. ChatGPT and Copilot had already taught developers to pay for...",
+    "channelTitle": "dave martin",
+    "publishDate": "2026-12-02T18:38:52Z",
+    "duration": "PT50M53S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/HW5ePq_blAA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Michael Truell"
+  },
+  {
+    "id": "pS3zoC15qDk",
+    "company": "openai",
+    "category": "openai",
+    "title": "4 Years After ChatGPT, AI Can Now Work Almost a Full Week on Its Own",
+    "description": "Four years ago today, on November 30, 2022, OpenAI put a free chat window on the internet called ChatGPT. This is the whole story of what happened next, year by year: the exams, the Nobel Prizes, the shock from China, gold at the math olympiad, AI helping with famous math problems, and the moments the stakes became real. Then what really changed for you, who predicted it right, and what the people closest to it expect in the next four years.\n\nWatch next: AI 2027 Update: The Intelligence Explosion Is Now Expected Next Year, https://youtu.be/kNtp2b5LNKE\n\nThen vs now, by the numbers: about 1.2 billion people a week use ChatGPT, OpenAI says (Sep 2026). The length of task AI can finish on its own half the time went from about 3.5 minutes (GPT-4, Mar 2023) to about 40 hours by METR's estimate (Nov 2026), which METR itself calls quite speculative. The same quality of answer became about 280 times cheaper in two years (Stanford AI Index). Claims are told as claims and forecasts as forecasts, each with who said it and when. Nothing here is financial, investment or medical advice.\n\nIn their own words: Nick Turley, Greg Brockman, Geoffrey Hinton, Yann LeCun, Demis Hassabis, John Jumper, Jakub Pachocki, Alex Lupsasca, Kevin Weil, Boris Cherny, Beth Barnes, Sam Altman and Dario Amodei.\n\nResearched and written with Claude, Anthropic's AI, and reviewed by Steven, who runs this channel. Not affiliated with or endorsed by Anthropic.\n\nCHAPTERS:\n0:00 Four years ago today\n1:07 Day one\n1:44 2023: the world wakes up\n4:34 2024: it talks and reasons\n7:02 2025: agents, a shock and a gold medal\n9:53 2026: new science, real stakes\n12:40 Then vs now\n15:10 Who predicted it right\n18:15 What changed for you\n20:38 The next four years\n22:06 Where it stands\n\nSources: OpenAI, \"Introducing ChatGPT\" (30 Nov 2022), \"GPT-4\" (14 Mar 2023), \"Learning to reason with LLMs\" (12 Sep 2024), \"Model disproves discrete geometry conjecture\" (May 2026), \"Hugging Face incident and the road ahead\" (Aug 2026), DevDay 2026 recap. Reuters (UBS/Similarweb estimate, Feb 2023). Martínez, \"Re-evaluating GPT-4's bar exam performance\" (2024). Future of Life Institute open letter (Mar 2023). Pew Research Center (2023 to 2026). Nobel Prize announcements (Oct 2024). Google DeepMind, \"AlphaFold: five years of impact\" (Nov 2025) and IMO announcement (Jul 2025). DeepSeek R1 release (Jan 2025). Anthropic, Project Glasswing (Apr 2026). Smithsonian Magazine (Jacobian conjecture, Riemann Hypothesis, 2026). Axios (GPT-6 Astra, Sep 2026). METR, Time Horizon 1.1 (Jan 2026), Anthropic AI R&D acceleration assessment (5 Nov 2026), Q4 2026 capability update (20 Nov 2026). AI Futures Project, Q3.5 Timelines Update (10 Nov 2026). Lean FRO / Mathlib statement (21 Nov 2026). Scott Aaronson's blog (24 Nov 2026). Stanford HAI AI Index 2025 and 2026. Epoch AI, \"The plunging price of thought\" (Sep 2026). SWE-bench paper (2023) and Vals AI. GPQA paper (2023). AFP (IMO 2026). The Information via Fortune (2022 revenue); Reuters/Axios and FT (2026 revenue pace). Company filings via Omni Calculator (capital spending). Paul Christiano on LessWrong (Feb 2022). Metaculus, date of AGI. Fortune (radiologists, May 2026). Gallup AI indicator. St. Louis Fed, FRED Blog (Aug 2026). Stanford Digital Economy Lab (Aug 2026). PRAIM study, Nature Medicine (Jan 2025). Insilico Medicine (Phase III, Jul 2026). Harvard AI tutor trial, Scientific Reports (Jun 2025).\n\nClips of people speaking are short excerpts shown for news reporting and commentary, each labeled on screen with the speaker, the source and the date. All material belongs to its owners:\n- OpenAI Podcast: Nick Turley (Mark Chen beside him, cropped out), posted July 1, 2025; Jakub Pachocki, posted August 15, 2025; Alex Lupsasca and Kevin Weil (host Andrew Mayne in one wide shot), posted November 20, 2025.\n- OpenAI, GPT-4 Developer Livestream, Greg Brockman, March 14, 2023.\n- 60 Minutes (CBS News), Geoffrey Hinton (Scott Pelley seen and heard asking one question), posted October 9, 2023.\n- Lex Fridman Podcast #416, Yann LeCun, posted March 7, 2024.\n- Nobel Prize, official interviews: Demis Hassabis (posted February 28, 2025) and John Jumper (posted April 18, 2025).\n- Computer History Museum, Boris Cherny, posted September 26, 2026.\n- 80,000 Hours Podcast, Beth Barnes, posted June 2, 2025.\n- StrictlyVC (Connie Loizos), Sam Altman, posted January 18, 2023.\n- Dwarkesh Podcast, Dario Amodei, posted August 8, 2023.\n- Google DeepMind podcast, Demis Hassabis (host Hannah Fry in one wide shot, cropped), posted December 16, 2025.\n- The Knowledge Project, Greg Brockman, posted April 22, 2026.\nAnimations made in code. Narration and music made with ElevenLabs. Captions on the clips are taken from each clip's own audio.",
+    "channelTitle": "Abundant Future",
+    "publishDate": "2026-12-01T00:39:48Z",
+    "duration": "PT23M2S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/pS3zoC15qDk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Kevin Weil"
+  },
+  {
+    "id": "B14CQ7J-XVQ",
+    "company": "google",
+    "category": "google",
+    "title": "The Man Who Knew Too Much: Sebastian Mallaby on Demis Hassabis and His Infinity Machine",
+    "description": "“If anything, we underestimate the importance of AI. We don’t overestimate it.” — Sebastian Mallaby\n\nYesterday, in our series with the shortlisted authors of the FT Business Book of the Year, we talked about Ozempic, perhaps the most consequential drug of our age. Today, we talk about today’s most consequential technology. No prizes for guessing that one.\n\nSebastian Mallaby won the FT prize in 2016 with The Man Who Knew, his biography of central banker Alan Greenspan. It was Greenspan, Mallaby reminds us, who spent his life studying economic bubbles, yet still couldn’t prevent either the dot-com stock market bubble of the late 1990s or the US housing bubble of the mid-2000s.\n\nMallaby’s latest book, The Infinity Machine, is about another all-too-knowing man. Demis Hassabis has been worrying about AI risk since he founded DeepMind in 2010. And yet, as Mallaby puts it, even a Nobel laureate like Hassabis might not be able to avoid the disaster he’s been fretting about. If Hitchcock had made the movie, he might have called it The Man Who Knew Too Much.\n\nA lot has happened since Mallaby was last on the show in April. Hassabis has stepped down as CEO of Google DeepMind to focus on his AI drug discovery startup Isomorphic Labs. Mallaby, who spent 30 hours with him in a room above a North London pub talking about everything from existential AI risk to Liverpool Football Club, reveals the real story of Hassabis’s DeepMind retreat. According to Mallaby, it’s mostly about his feud with Sergey Brin, who now fancies himself as Google’s AI supremo.\n\nNobody has won the prize twice. But, in our age of AI and GLP-1s, stranger things have happened. And tomorrow, more AI. This time with Katrina Manson, author of Project Maven, about the Pentagon’s quest to bring AI to war. A mashup of Dr. Strangelove and The Man Who Knew Too Much.\n\nTHE SHORTLIST ON KEEN ON AMERICA\n\n• Friday, November 27: Alex Perry, Blood Will Flow: The Murderous Business of Oil and Gas\n\n• Saturday, November 28: Liaquat Ahamed, 1873: The Rothschilds, the First Great Depression, and the Making of the Modern World\n\n• Sunday, November 29: Aimee Donnellan, Off the Scales: The Inside Story of Ozempic and the Race to Cure Obesity\n\n• Monday, November 30: Sebastian Mallaby, The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence\n\n• Tuesday, December 1: Katrina Manson, Project Maven: A Marine Colonel, His Team, and the Dawn of AI Warfare\n\n• Wednesday, December 2: Carissa Véliz, Prophecy: Prediction, Power, and the Fight for the Future, from Ancient Oracles to AI. The winner is announced in London the same day.\n\nABOUT THE GUEST\n\nSebastian Mallaby is the Paul A. Volcker senior fellow for international economics at the Council on Foreign Relations. His books include More Money Than God, The Power Law and The Man Who Knew, which won the 2016 FT Business Book of the Year. The Infinity Machine is on the 2026 shortlist.\n\nABOUT KEEN ON AMERICA\n\nNobody asks more awkward questions than the Anglo-American writer and filmmaker Andrew Keen. With over 3,000 episodes since the show launched on TechCrunch in 2010, Keen On America is a daily conversation about the ideas, books and arguments shaping the United States. New episodes every day. Yeah, every bleeping day. Daily madness.\n\nLIVE IN SAN FRANCISCO\n\n• How to See America. Who Stole America’s Pride? Arlie Russell Hochschild in conversation with Andrew Keen, Manny’s, December 8. Tickets: https://www.eventbrite.com/e/how-to-see-america-who-stole-americas-pride-tickets-2003996604791\n\n• What the Hell Happened in 2026? Jonathan Weber puts Andrew Keen on the couch for a year in review, Manny’s, December 16. Tickets: https://www.eventbrite.com/e/what-the-hell-happened-in-2026-a-year-in-review-tickets-2005150183175\n\nCHAPTERS\n\n00:00 — Intro\n02:35 — Two kinds of screw-up\n05:05 — Why Hassabis stepped down\n07:12 — Season tickets at Liverpool\n08:48 — What Isomorphic Labs does\n11:49 — The scientist wins out\n13:59 — The feud with Sergey Brin\n16:41 — A third chair at Google I/O\n23:16 — Science first, business second\n25:03 — Why the AI backlash\n29:26 — Shuttle diplomacy on AI safety\n32:24 — AGI, Einstein and 1910\n36:08 — A real bubble on a real technology\n39:51 — We underestimate AI\n44:25 — Next book: inside Anthropic",
+    "channelTitle": "Keen On",
+    "publishDate": "2026-11-30T15:57:37Z",
+    "duration": "PT46M26S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/B14CQ7J-XVQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Demis Hassabis"
+  },
+  {
+    "id": "Rjo_l9qqNAU",
+    "company": "openai",
+    "category": "openai",
+    "title": "美国感恩节长周末交流Q&A:大盘年底走势，AI投资机会、个股MSFT/GOOGL/ANT等",
+    "description": "00:00:00 测试可跳过\n00:04:10 开场介绍\n00:07:30 大盘市场环境变化\n00:22:15 大盘技术走势\n00:39:50 AI投资机会和观点 （芯片储存算力等）\n01:08:25 群友问题：个股MSFT、GOOGL、SPCX、TSLA等\n01:15:05 群友问题：回调仓位控制，对冲\n01:19:58 群友问题：消费板块TGT、COST、WMT，金融V、MA医疗等\n01:33:57 群友问题：指数QQQ、标普等\n01:42:30 群友问题：NFLX、DIS\n01:46:25  Anthropic操作\n01:52:23 END\n\n近期市场大幅震荡，引发全球资本市场恐慌。不过市场目前大格局其实和我们前面录像和每天提示相差无几。如何理解和解读提供的这些信息？如何转化为实际操作？包括大家私信的各种问题......趁本周美国感恩节长周末和大家一起探讨。非正式讲座，只是回答大家问题。时长根据大家问题多少决定，欢迎大家参加！\n毕肯证券学院 www.beaconsi.org  客服：beacon.si@outlook.com",
+    "channelTitle": "船老大美股日志（MLERP投资）",
+    "publishDate": "2026-11-30T07:57:38Z",
+    "duration": "PT1H53M44S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/Rjo_l9qqNAU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Kevin Weil"
+  },
+  {
     "id": "0Y99PYTaHyI",
     "company": "google",
     "category": "google",
@@ -85,6 +255,40 @@
     "person": "Mark Chen"
   },
   {
+    "id": "ScPsONm8VpQ",
+    "company": "google",
+    "category": "google",
+    "title": "How did a straight line see AI coming?",
+    "description": "In 1999, Ray Kurzweil extended a chart of computing power and said machines would match us by 2029. How did a straight line see AI coming?\nMade with Claude: this film was researched, written, animated and edited by Claude, Anthropic's AI, under human direction.\n\nPeople thought he was crazy. By November 2026, AI labs report AI doing a growing share of their own research, and forecasters have been moving their dates toward his. This film follows the people who drew the lines, from Turing and the 1956 Dartmouth summer to Moravec, Kurzweil, Vinge and Shane Legg: what they saw, what everyone else saw, how their forecasts held up, the strongest case against the straight line, and whether the line is bending now.\n\nFilm 1 of 4 in THE STRAIGHT LINE. Watch all four in order: https://www.youtube.com/playlist?list=PLDpdYn53ebw4\n\nChapters\n0:00 Cold open\n1:14 1. Ten Men, One Summer\n2:46 2. A Wild Extrapolation of Very Little Data\n4:56 3. The Man with the Chart\n6:26 4. The Last Invention\n7:11 5. The Disciples\n9:21 6. What You Could See in 2015\n12:27 7. Always Twenty Years Away\n14:52 8. Straight Lines on a Graph\n19:23 9. November 2026\n26:00 10. The Case Against the Line\n35:03 11. The Dates Arrive\n\nFootage (watch the full originals)\nDwarkesh Patel: Dario Amodei (2023)\nhttps://www.youtube.com/watch?v=Nlkk3glap_U\nDwarkesh Patel: Dario Amodei (2026)\nhttps://www.youtube.com/watch?v=n1E9IZfvGMA\nLex Fridman: Dario Amodei\nhttps://www.youtube.com/watch?v=ugvHCXCOmm4\nBBC News: Computer teaches itself to play games\nhttps://www.youtube.com/watch?v=nwx96e7qck0\nTED: Nick Bostrom\nhttps://www.youtube.com/watch?v=MnT1xgZgkpk\nDwarkesh Patel: Paul Christiano\nhttps://www.youtube.com/watch?v=SyHM5hNPAEo\nDwarkesh Patel: \"Recursive self-improvement has started\"\nhttps://www.youtube.com/watch?v=1NHPDzpfR6Y\n80,000 Hours: The Scariest AI Report I’ve Ever Seen\nhttps://www.youtube.com/watch?v=P6-_knLbuuk\n80,000 Hours: What the hell happened with AGI timelines in 2026?\nhttps://www.youtube.com/watch?v=31Uhv12ZLHU\nDwarkesh Patel: Ege Erdil & Tamay Besiroglu\nhttps://www.youtube.com/watch?v=WLBsUarvWTw\nDwarkesh Patel: Gwern\nhttps://www.youtube.com/watch?v=a42key59cZQ\nDwarkesh Patel: Demis Hassabis\nhttps://www.youtube.com/watch?v=qTogNUV3CAI\n60 Minutes: Geoffrey Hinton\nhttps://www.youtube.com/watch?v=qrvK_KuIeJk\nDSAI: Ilya Sutskever, NeurIPS 2024 Test of Time talk\nhttps://www.youtube.com/watch?v=HlGi4OOuZyw\nAI Weekly: Ilya Sutskever at NIPS 2014\nhttps://www.youtube.com/watch?v=9l9xGoyDhMM\nJane Street: \"Is the AI Singularity Coming?\"\nhttps://www.youtube.com/watch?v=IlgvRtTwaUs\nY Combinator: Jared Kaplan\nhttps://www.youtube.com/watch?v=p8Jx4qvDoSo\nDwarkesh Patel: Holden Karnofsky\nhttps://www.youtube.com/watch?v=UckqpcOu5SY\nHarold Channer: Ray Kurzweil (1999)\nhttps://www.youtube.com/watch?v=97c2ezJ_1U8\n92nd Street Y: Ray Kurzweil with David S. Rose\nhttps://www.youtube.com/watch?v=7oAlD3lMNXo\nJoe Rogan Experience (episode 2117): Ray Kurzweil\nhttps://www.youtube.com/watch?v=w4vrOUau2iY\nGoogle DeepMind: Shane Legg, The arrival of AGI\nhttps://www.youtube.com/watch?v=l3u_FAv33G0\nDwarkesh Patel: Shane Legg\nhttps://www.youtube.com/watch?v=Kc1atfJkiJU\nTED: Shane Legg and Chris Anderson\nhttps://www.youtube.com/watch?v=kMUdrUP-QCs\nDwarkesh Patel: Leopold Aschenbrenner\nhttps://www.youtube.com/watch?v=zdbVtZIn9IM\nThe Lighthill debate on Artificial Intelligence (BBC, 1973)\nhttps://www.youtube.com/watch?v=03p2CADwGF8\nThinking Allowed: John McCarthy\nhttps://www.youtube.com/watch?v=Ozipf13jRr4\nFocus On Risk: Gordon Moore (1997)\nhttps://www.youtube.com/watch?v=Md4RSsupKuE\nKleurnet: Hans Moravec (1997)\nhttps://www.youtube.com/watch?v=4eVv01xOoSo\nCMU Robotics Institute: Herbert A. Simon\nhttps://www.youtube.com/watch?v=r-naBUbhUEs\nMike Gargan: The Thinking Machine (1961)\nhttps://www.youtube.com/watch?v=s7Apsqv0CpI\nScience, Technology & the Future: Vernor Vinge\nhttps://www.youtube.com/watch?v=tngUabHOea0\n\nHow this was made: Claude (Anthropic) did the research, writing, animation code and editing, directed by a human; Gemini helped review cuts. The narrator is a synthetic ElevenLabs voice; the music is AI-generated. Every chart, simulation and background is computed for this series. Charts marked \"schematic\" show shape, not data; every other figure is from the papers, data and reports credited at the end of the film. Interview clips are short excerpts, credited on screen.\n\nTHE STRAIGHT LINE: four films on AI progress, November 2026. Each stands on its own.\n1 · How did a straight line see AI coming?  (this film)\n2 · Will AI start building the next AI?  https://www.youtube.com/watch?v=yeVNpv4kmkA\n3 · Can we still read what AI is thinking?  https://www.youtube.com/watch?v=mVoJDV8TeRw\n4 · Who can slow down AI? Follow the chips and the money  https://www.youtube.com/watch?v=FPvjXLjXz6Q\n\n#AI #AGI #RayKurzweil",
+    "channelTitle": "David Shor",
+    "publishDate": "2026-11-25T03:25:24Z",
+    "duration": "PT38M36S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/ScPsONm8VpQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Shane Legg"
+  },
+  {
+    "id": "coB_LwwhoBo",
+    "company": "openai",
+    "category": "openai",
+    "title": "Episode 12 - Tea for Two - Fireside Chat, Growing Up Was Different in England vs USA",
+    "description": "We're doing things a little differently this week on Tea for Two!\n\nFor Episode 12, we've taken the podcast outside for a good old-fashioned fireside chat! So grab a cuppa, get comfortable and join us by the fire.\n\nA little heads-up! Since we're recording outdoors, you'll hear the crackling fire, crickets, wildlife and all the other sounds of an Alabama evening. It's all part of the experience!\n\nThis week, we're taking a trip down memory lane, comparing what it was like growing up in England versus growing up in small-town Alabama.\n\nFrom British school days and walking everywhere to American high schools, learning to drive and the world of college sororities, we discover just how different our childhoods really were!\n\nWe also chat about life in Alabama, our plans for The Bama Brit studio, family adventures, some funny British and American language differences and a few of your lovely comments and questions.\n\nIt's a relaxed episode with plenty of laughs, a few unexpected interruptions from nature and our dog Ruby keeping us company!\n\nWe'd love to hear from you! Did you grow up in a small town or a big city? What are some of your favorite childhood memories? And should we do more fireside episodes?\n\nThanks for being part of our journey. We really appreciate every single one of you!\n\nCheers Bruvaaa!\n\nFollow us:\nThe Bama Brit – @thebamabrit (All socials)\nMrs. Bama Brit – @mrsbamabrit (TikTok only)\n\nFacebook⁠ - https://www.facebook.com/thebamabrit/  \n\n⁠TikTok⁠ - https://www.tiktok.com/@thebamabrit \n\n⁠Instagram⁠ - https://www.instagram.com/thebamabrit/  ⁠\n\nSpotify⁠ - https://open.spotify.com/show/1GLJEDAEzgW0qlsbCl5ry6?si=vagq6DZ_S-WuuS0J8_9hcA\n\nApple⁠ - https://podcasts.apple.com/us/podcast/tea-for-two-the-bama-brit-podcast/id6807241330\n\nMerch - https://the-bama-brit-shop.fourthwall.com\n\n#TheBamaBrit #TeaForTwo #BritishVsAmerican #FiresideChat #GrowingUp #Podcast",
+    "channelTitle": "The Bama Brit",
+    "publishDate": "2026-11-22T20:00:10Z",
+    "duration": "PT53M4S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/coB_LwwhoBo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Jiayi Weng"
+  },
+  {
     "id": "43auweSbOoc",
     "company": "google",
     "category": "google",
@@ -100,6 +304,40 @@
       "height": 720
     },
     "person": "Demis Hassabis"
+  },
+  {
+    "id": "Bnj6vPloe4E",
+    "company": "openai",
+    "category": "openai",
+    "title": "Kann Kevin die Kritik nachvollziehen? | Reality Detektiv Kevin Schäfer - dem Gossip auf der Spur",
+    "description": "Reality Detektiv Kevin Schäfer - dem Gossip auf der Spur - Alle Folgen auch als Vodcast auf RTL+ 👉 *https://plus.rtl.de/reality-detektiv-kevin-schafer-dem-gossip-auf-der-spur-p_266763?utm_source=youtube&utm_medium=editorial&utm_campaign=beschreibung&utm_marketing_tactic=organic_social&utm_term=rtl-plus*\n\nReality Detektiv Kevin Schäfer - dem Gossip auf der Spur\n\nWarum wurde „Forsthaus Rampensau“ verschoben, und was steckt hinter den Gerüchten? Außerdem sprechen wir über Theresia Fischers Trennung, Claudia Oberts Dschungelcamp-Pläne und andere angebliche KandidatInnen.\n\nBei den Shows der Woche schauen wir auf „Prominent Verwandt“, den „Promihof“, „Promibüßen“ und „Temptation Island“: Meike legt sich mit der Produktion an, bei Kate und Jakub wird es ernster und Tara kämpft mit den Gefühlen aus ihrer vergangenen Beziehung. Dazu gibt’s neue Entwicklungen bei „Germany Shore“ und eine Runde „Unterste Schublade“ mit YouTube-Reactor Sanijel.\n\n📅 Wann geht's los?\nJeden Dienstag bekommt ihr eine neue Folge!\n\n🔔 *Verpasst keine Updates* – abonniert unseren Kanal und aktiviert die Glocke, um über alle neuen Folgen informiert zu werden!👉 https://www.youtube.com/c/@RTLPlus \n\n\n📱 Folgt uns auf Social Media:\nInstagram: https://www.instagram.com/rtlplus/\nTikTok: https://www.tiktok.com/@rtlplus\nFacebook: https://www.facebook.com/RTLplus/\n\n#RTLPlus #RealityTV #TVShow",
+    "channelTitle": "RTL+",
+    "publishDate": "2026-11-19T23:01:34Z",
+    "duration": "PT31M",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/Bnj6vPloe4E/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Kevin Weil"
+  },
+  {
+    "id": "xA_wQFBD5eM",
+    "company": "anthropic",
+    "category": "anthropic",
+    "title": "WATCH: Anthropic Debuts On NASDAQ | ANTHROPIC MEGA IPO Listing | Dario Amodei | N18G",
+    "description": "🔴ANTHROPIC'S WALL STREET DEBUT LIVE: ANTHROPIC MEGA IPO Listing | Dario Amodei | N18G\n🔴 Anthropic IPO LISTING LIVE: Anthropic Debuts on NASDAQ | Wall Street | Dario Amodei | N18G | CNBC TV18\nLive from the Nasdaq opening bell as artificial intelligence giant Anthropic is expected to make its debut on Wall Street, in one of the biggest ever initial public offerings. \nAnthropic PBC's record-breaking IPO is set to bring in returns worth billions of dollars for several financial firms that bet the house on the Claude chatbox maker. The company, after its debut on Thursday on the Nasdaq Global Select Market, will be the first-ever frontier lab to go public. It priced its shares at $83 apiece, giving it an approximately $1.5 trillion valuation, up around $100 billion from the higher end of its previous range.  \n#anthropic #anthropicipo #anthropiclisting #nasdaq #wallstreet #darioamodei #ipo #iponews #ipolisting #artificialintelligence #ai #aistocks #aicompany #claudeai #generativeai #techipo #techstocks #cnbctv18 \nanthropic ipo, anthropic listing, anthropic nasdaq, anthropic stock, anthropic ipo live, anthropic debut, anthropic public listing, dario amodei, anthropic ceo, wall street, nasdaq listing, ai stocks, artificial intelligence, ai industry, ai companies, ai startup, tech ipo, us stock market, american stock market, ipo news, ipo listing live, stock market live, tech stocks, ai investment, generative ai, claude ai, anthropic claude, silicon valley, global markets,",
+    "channelTitle": "CNBC-TV18",
+    "publishDate": "2026-11-19T15:43:27Z",
+    "duration": "PT21M10S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/xA_wQFBD5eM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Daniela Amodei"
   },
   {
     "id": "jjmSkAkShjA",
@@ -221,6 +459,23 @@
     "person": "Ryo Lu"
   },
   {
+    "id": "jTdqTPWocCA",
+    "company": "cursor",
+    "category": "cursor",
+    "title": "Cursor Enterprise & Customer Engineering Interview Questions and Answers",
+    "description": "In this video, you'll learn how to effectively tackle Cursor enterprise and customer engineering interview questions. We break down the key concepts of Cursor, its unique capabilities, and how to articulate its value in an engineering context, ensuring you're well-prepared for your next technical interview.\n0:00 – Introduction\n0:33 – Cursor Fundamentals\n7:52 – Enterprise Identity, Privacy, And Governance\n14:44 – Customer Engineering\n21:52 – Advanced Scenarios\n27:04 – Like & Share\nBy understanding the fundamentals of Cursor and its applications, you'll be ready to impress interviewers with informed answers about enterprise value, customer onboarding, and development efficiency. If you found this video helpful, please like, subscribe, and share your thoughts in the comments below! Stay tuned for more insights on technical interviews and engineering best practices.\n\nAbout Tech by CandiMentor: Tech by CandiMentor is a YouTube channel for technical interview preparation, tech career roadmaps and plain-English technology explainers (data engineering, cloud, SRE, embedded, VLSI, AI and more). We publish interview question series, role comparisons and company interview guides for freshers and working engineers.\n\n#CursorInterviewQuestions #CustomerEngineering #TechInterviews #SoftwareDevelopment #CodingInterviews #EngineeringCareers #AI #Cursor #InterviewPreparation #TechByCandiMentor #SoftwareEngineering #JobInterviewTips",
+    "channelTitle": "Tech guide by CandiMentor ",
+    "publishDate": "2026-11-18T09:17:42Z",
+    "duration": "PT27M47S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/jTdqTPWocCA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Ryo Lu"
+  },
+  {
     "id": "_cabOR7RYng",
     "company": "openai",
     "category": "openai",
@@ -236,6 +491,57 @@
       "height": 720
     },
     "person": "Romain Huet"
+  },
+  {
+    "id": "zmedVrU3cWA",
+    "company": "openai",
+    "category": "openai",
+    "title": "OpenAI Software Engineering & AI Infrastructure Interview Questions and Answers",
+    "description": "In this video, you'll discover how to prepare for OpenAI software engineering interviews by mastering essential concepts related to AI infrastructure. We’ll break down key topics like processes, data structures, and reliable APIs, ensuring you can confidently tackle common interview questions and present well-rounded answers.\n0:00 – Introduction\n0:37 – Software Engineering Fundamentals\n8:38 – Distributed Systems\n16:48 – LLM Systems And AI Infrastructure\n25:00 – Production Incidents\n32:13 – Like & Share\nBy understanding the core principles of software engineering and AI infrastructure, you'll be well-equipped to handle the toughest interview scenarios. Don't forget to like this video, subscribe for more insights, and share your thoughts in the comments! Keywords like \"OpenAI interview questions\" and \"AI infrastructure tips\" are essential for your preparation.\n\nAbout Tech by CandiMentor: Tech by CandiMentor is a YouTube channel for technical interview preparation, tech career roadmaps and plain-English technology explainers (data engineering, cloud, SRE, embedded, VLSI, AI and more). We publish interview question series, role comparisons and company interview guides for freshers and working engineers.\n\n#OpenAIInterview #AIInfrastructure #SoftwareEngineering #TechInterviews #EngineeringQuestions #DistributedSystems #LargeLanguageModels #InterviewPreparation #OpenAI #SoftwareDevelopment #CodingInterviews #TechCareers",
+    "channelTitle": "Tech guide by CandiMentor ",
+    "publishDate": "2026-11-18T03:30:07Z",
+    "duration": "PT32M18S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/zmedVrU3cWA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Sherwin Wu"
+  },
+  {
+    "id": "-tInr5AA-5k",
+    "company": "anthropic",
+    "category": "anthropic",
+    "title": "Anthropic Research Engineer & ML Scientist Interview Questions and Answers",
+    "description": "In this video, we cover essential interview questions and answers for Anthropic research engineer and machine learning scientist roles. Viewers will learn about the critical differences between these positions, how to effectively communicate trade-offs, and the core concepts of transformers, alignment, and more — all crucial for succeeding in your interview.\n0:00 – Introduction\n0:40 – Foundations\n7:11 – Fine-Tuning, Alignment, and Evaluation\n14:59 – Experiments, Systems, and Scaling\n23:52 – Safety, Incidents, Advanced Reasoning\n32:46 – Like & Share\nBy understanding the nuances of research and engineering roles, as well as the technicalities behind language models, you'll be better prepared for your interview at Anthropic. Don't forget to like this video, subscribe for more tech career insights, and share your thoughts in the comments! Keywords: Anthropic interview questions, ML scientist interview, transformer basics.\n\nAbout Tech by CandiMentor: Tech by CandiMentor is a YouTube channel for technical interview preparation, tech career roadmaps and plain-English technology explainers (data engineering, cloud, SRE, embedded, VLSI, AI and more). We publish interview question series, role comparisons and company interview guides for freshers and working engineers.\n\n#AnthropicInterview #MLScientistInterview #TechInterviews #MachineLearning #ResearchEngineer #Transformers #AI #EngineeringRoles #LanguageModels #InterviewPreparation #MLResearch #CareerAdvice",
+    "channelTitle": "Tech guide by CandiMentor ",
+    "publishDate": "2026-11-18T03:30:05Z",
+    "duration": "PT32M51S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/-tInr5AA-5k/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Jenny Wen"
+  },
+  {
+    "id": "QTihYLCUVHM",
+    "company": "google",
+    "category": "google",
+    "title": "Bill Gurley: Anthropic Is Big Tech Now",
+    "description": "Bill Gurley thinks Anthropic has built an extraordinary business. He also has serious questions about its vision for AI and the power a handful of companies could have over the technology’s future.\n\nWe talk about Anthropic’s IPO, whether open source can keep AI competitive, what Jensen Huang’s departure means for Nvidia, and the risks behind the “Bank of Nvidia.” Plus: “handoverism,” and the question of whether humans could one day cede control to AI.\n\nA conversation about who’s building AI, who’s paying for it, and who ultimately gets to decide where it goes.\n\nChapters\n00:00 Anthropic, Nvidia and the fight over AI competition\n02:22 How open source can prevent monopolies\n05:07 Could Google, Meta and startups build together?\n08:34 What happens to the “Bank of Nvidia”?\n12:41 Has AI spending reached the edge?\n15:03 Anthropic’s finances and commitments\n17:28 “Anthropic is big tech”\n18:23 “Handoverism”: who stays in control of AI?\n22:46 Should Nvidia consider bringing Jensen back?\n24:42 Gurley’s closing take on Anthropic",
+    "channelTitle": "Deirdre Bosa",
+    "publishDate": "2026-11-17T19:45:17Z",
+    "duration": "PT24M36S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/QTihYLCUVHM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Logan Kilpatrick"
   },
   {
     "id": "tLEQeTggX2A",
@@ -374,6 +680,23 @@
     "person": "Dario Amodei"
   },
   {
+    "id": "mNIYbP3LRpM",
+    "company": "anthropic",
+    "category": "anthropic",
+    "title": "Anthropic IPO roadshow - CEO Dario Amodei in Conversation with Jamie Dimon",
+    "description": "Anthropic CEO Dario Amodei in Conversation with Jamie Dimon，IPO roadshow，路演",
+    "channelTitle": "10baggers",
+    "publishDate": "2026-11-16T04:52:34Z",
+    "duration": "PT38M1S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/mNIYbP3LRpM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Dario Amodei"
+  },
+  {
     "id": "PaMTjhO7hio",
     "company": "a16z",
     "category": "a16z",
@@ -442,6 +765,23 @@
     "person": "Kevin Weil"
   },
   {
+    "id": "DaPDu8rNTno",
+    "company": "anthropic",
+    "category": "anthropic",
+    "title": "Dive Radio: Nobody Has It Together",
+    "description": "This is Dive Radio. A weekly live show about tech and design and the people brave enough to stay curious.\n\nA design therapy episode: after the week's news and Lenny's job market report, we talked about what we're not good at, then played videos from people across the community on how they balance work, family and health.\n\nDive Club Group Chat Discord: https://dive.radio/discord\n\nSpotify: https://open.spotify.com/episode/5Vdlv8cUtmrtzqkz6drmry\nApple Podcasts: https://podcasts.apple.com/podcast/dive-radio/id6837113142?i=1000803050172\n\nSponsors\nNotion: docs, projects and AI agents in one workspace: https://ntn.so/diveradio\nMobbin: search real screens and flows from the best apps: https://mobbin.com/\nPaper: a design canvas that is real HTML and CSS: https://paper.design/\nLovable: describe an app and Lovable builds it: https://lovable.link/1BKNKiw\n\nEpisode Chapters\n0:00 Countdown\n5:13 The show starts\n11:02 The week's AI news\n15:13 Tommy's documentary intro, built in code\n21:56 What it cost\n24:07 Lenny's job market report\n27:15 Demand for designers hits a record low\n29:51 Our own survey on pay and the job hunt\n33:54 What we've gotten worse at\n36:34 Phones, and never unplugging\n40:41 Family time and burnout\n46:21 HUMAN.md, Briana May's site\n48:10 Briana May\n54:49 What we hand our agents overnight\n1:00:19 Noah Levin, Figma\n1:05:01 Kyle Zantos\n1:08:46 A nanny so a founder's family could move\n1:10:10 Grace Walker, Spellbook\n1:14:16 Josh Puckett\n1:16:15 Next Deep Dive: Paul Jun\n1:17:47 Ridd's year of basketball\n1:21:15 Soleio\n1:23:14 Nick Pattison\n1:26:33 Maiane Gabriele\n1:29:59 Frank Bach\n1:33:45 Andrew Wendling\n1:38:18 Katie Dill, Stripe\n1:42:44 Peter Yang\n1:47:10 Peter Yang with Ashley Alexander\n1:50:33 Tommy's story\n1:55:47 Ioana Teleanu: the Design Wellbeing Index\n1:59:08 Wrap, and next week\n\nLinks from the show\nSend us your workflow video: https://dive.radio/submit\nTake our Design Work Survey, open through November: https://survey.dive.radio\n🎥 SUBMISSION · Briana May: a full-time job, two small boys, and a 4 AM block she protects every day: https://www.dropbox.com/scl/fi/62838skir3y5uth0aq08b/Briana-May_Balancing-AI-Work-and-Parenting-Full-Time.mp4?rlkey=s511papy4jipxslszydlnqdst&dl=0\n🎥 SUBMISSION · Noah Levin, Figma: a new dad who stopped trying to keep up with every Slack and tweet: https://www.dropbox.com/scl/fi/hhcflhqqpg51ilah2med8/Noah-Levin_VP-Design_Figma.mp4?rlkey=ofvo6su48u43vrzqqupdaluso&dl=0\n🎥 SUBMISSION · Kyle Zantos: a four-and-a-half-year-old son, two giant goldendoodles, and chores that live in \"one brain\": https://www.dropbox.com/scl/fi/47u927a5rd2rz5csqxg7j/Kyle-Zantos_Designer-Builder_Dissonant-Resolve.mp4?rlkey=rw1zotuxwxtk2uhf6kxzk27rr&dl=0\n🎥 SUBMISSION · Grace Walker, Spellbook: \"I'm not really aiming for balance\", with the orbit visual she vibe coded: https://www.dropbox.com/scl/fi/3q6nzt576q0tyb1akrs9y/Grace-Walker_Creative-Director_Spellbook.mp4?rlkey=h36mkwnu3lf9u3ui71b7qqxyg&dl=0\n🎥 SUBMISSION · Josh Puckett: he wants to end every day worn out, and the Hunter S. Thompson quote: https://www.dropbox.com/scl/fi/medwnvyjssqyzt6n7kw7f/josh-puckett-deep-dive-worn-out-quote.mp4?rlkey=s5i8umv4bwszgsd7a6hk0pcpm&dl=0\n🎥 SUBMISSION · Soleio, First of Kind: the Cult of Done poster and \"everybody's just trying to figure it out\": https://www.dropbox.com/scl/fi/wd1ujasc9rmmpnrn1cy09/Soleio_Host-of-First-of-Kind.mp4?rlkey=ahx5z4h516synbegni4ykzux3&dl=0\n🎥 SUBMISSION · Nick Pattison: \"slow is fast\", from Costa Rica, after 25 years grinding in front of a computer: https://www.dropbox.com/scl/fi/xagtwe6fmn4xi7ydxbokk/Nick-pattison-recording-slowing-down.mp4?rlkey=0cabgx8vrgovgwgvkrx3gfbtm&dl=0\n🎥 SUBMISSION · Maiane Gabriele: she worked until midnight at agencies and earned less than she does now: https://www.dropbox.com/scl/fi/jcexnbjy62bun0juvwasf/Maiane-Gabriele_Freelance-Designer.mp4?rlkey=svist55yofnnci9l052xaonyw&dl=0\n🎥 SUBMISSION · Frank Bach: a separate bank account for the bills, a daily walk, and \"I couldn't do it all by myself\": https://www.dropbox.com/scl/fi/b9ctk9kgvbx8t0w8vye72/Frank-Bach.mp4?rlkey=q70q0s9x0lx1n4l6pkdn65f6r&dl=0\n🎥 SUBMISSION · Andrew Wendling: false deadlines, his phone in the other room with his kids, and a Saturday \"holy trinity workout\": https://www.dropbox.com/scl/fi/b1tre1smg9yugytw53sij/andrewwendling_balance.mp4?rlkey=v4mh1gkebrhyf5b8jc2r6qhyr&dl=0\n🎥 SUBMISSION · Katie Dill, Stripe: health is part of your job, feed your brain more than AI news, and she learned to fly: https://www.dropbox.com/scl/fi/aonm5xevbzv89ho20b3n1/Katie-Dill_Head-of-Design_Stripe.mp4?rlkey=evzskmvlx9emp7bg6w9gjr4dj&dl=0\n\nNew episodes live every week. Drop a comment or call in. The best takes make the show.\n\nMore links: https://share.transistor.fm/s/0b7eb0be",
+    "channelTitle": "Tommy Geoco",
+    "publishDate": "2026-11-13T11:28:28Z",
+    "duration": "PT2H25S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/DaPDu8rNTno/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Jenny Wen"
+  },
+  {
     "id": "zklgPKL8Fb8",
     "company": "anthropic",
     "category": "anthropic",
@@ -508,6 +848,23 @@
       "height": 720
     },
     "person": "Sherwin Wu"
+  },
+  {
+    "id": "4fm_ykurNe8",
+    "company": "openai",
+    "category": "openai",
+    "title": "Private Equity, AI and the Changing Campground Owner | MC Fireside Chats",
+    "description": "Zachery Shankel of Paradox Development Group joins Brian Searl to discuss campground development, private equity buyers, AI booking and tent site trends.\n\nBrian Searl hosts this episode of MC Fireside Chats with Zachery Shankel of Paradox Development Group, Landan Dory of North Star Brokerage & Advisory and Kaleigh Day of Surf Junction Campground. Landan calls in from Fort Worth just after the OHI conference wraps up, Brian joins from Calgary, and the conversation covers off-season operations, private equity buyers, the decline of tent sites, AI-driven marketing and the flood of low-quality purchase offers hitting sellers.\n\nKaleigh describes the closing routine at Surf Junction in Ucluelet, British Columbia, including exit interviews with roughly 20 employees across the campground, surf school and rentals, plus guest feedback emails that shape next year's projects. Brian asks whether technology is creating a new type of campground operator, and Landan points to the wave of private equity money entering the space. He shares the example of a 189-space park north of Austin, Texas, where the well-capitalized buyer boarded up the management office, eliminated on-site staff, installed wireless metering on the pedestals and moved everything to online booking. Zach adds that 50 to 60 percent of the aspiring developers he talks to want a completely hands-off property with keypad gates and cleaning fees, and notes that his company is replacing tent sites with glamping units that double or triple the rental rate.\n\nThe group debates tent camping's future. Kaleigh says her tent sites in BC are still booked out, that many first-time campers arrive without etiquette around bear attractants, tarps or quiet hours, and that tent and sleeping bag rentals bring in younger guests priced out of an expensive region. Brian connects the decline to younger generations never being taught to enjoy the outdoors and cites a free Gen Z research report his company published. Landan argues part of the softness is oversupply, with more parks splitting the same number of camping stays, and makes the case for differentiation: a dog-focused brand called Willie Good Dog, Goldendoodle weekends, a Dark Sky certified park in Eastland, Texas, and the Mad Men toasted cigarettes story. Kaleigh contributes her wetsuit drying room, a shed with a dehumidifier that charges a nightly fee per wetsuit and stays packed all summer.\n\nZach explains that Paradox Development Group started in 2016 with a tiny home build, is now 100 percent B2B, and recently helped clients in Alabama and South Carolina with permitting for a veterans village and an RV park and glamping compound with three businesses on one property. He describes venture capitalists converting distressed trailer parks into RV parks, tiny home villages for workforce housing and farm stays, mostly in unzoned areas of South Carolina, Alabama and Texas, and warns newcomers about surprise costs like $500,000 electrical runs and three-acre septic systems. Brian and Landan discuss the shift from broadcast marketing to one-to-one AI personalization, the Harvest Hosts acquisition by Choice for around $130 million, and a fanatical Texas operator running 15 databases for hyper-targeted Google Ads.\n\nGuests: Zachery Shankel (Paradox Development Group), Landan Dory (North Star Brokerage & Advisory), Kaleigh Day (Surf Junction Campground)\n\nChapters\n0:00 Welcome and Introductions from Three Locations\n3:28 Off-Season Closing and Staff Exit Interviews\n6:51 Fix-and-Flip Campground Strategies Debated\n10:40 How Technology Changes the Campground Owner\n13:32 Private Equity and the Austin Park Sale\n21:24 Tent Sites Give Way to Glamping Units\n27:23 Tent Camping Etiquette and First-Time Campers\n30:28 Inside Paradox Development Group's Projects\n33:55 Market Oversupply and Finding Your Niche\n43:40 AI, Social Media and Hyper-Targeted Marketing\n53:37 OHI Conference Recap from Fort Worth\n1:01:43 Screening Out Low-Quality Purchase Offers\n\nListen to MC Fireside Chats as a podcast:\nApple Podcasts: https://podcasts.apple.com/us/podcast/mc-fireside-chats-an-outdoor-hospitality-podcast/id1550638548\nSpotify: https://open.spotify.com/show/7i7v5l1lwLQgFGpThdyk2U\nAmazon Music: https://music.amazon.com/podcasts/dfa337aa-07b0-4f53-b5ff-03a289a1cdc9/mc-fireside-chats-an-outdoor-hospitality-podcast\nEpisode page: https://mcfiresidechats.com/fireside-chats/mc-fireside-chats-november-11th-2026/",
+    "channelTitle": "Modern Campground",
+    "publishDate": "2026-11-12T08:30:48Z",
+    "duration": "PT1H6M59S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/4fm_ykurNe8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Romain Huet"
   },
   {
     "id": "1bAWYklLcVo",
@@ -644,6 +1001,23 @@
       "height": 720
     },
     "person": "Romain Huet"
+  },
+  {
+    "id": "qGf2Yvan4Wg",
+    "company": "google",
+    "category": "google",
+    "title": "Why PMs are suddenly valuable again | Tulsee Doshi (Head of Product, Gemini)",
+    "description": "Tulsee Doshi is head of product for Google’s frontier AI models, including Gemini and other multimodal models, such as Nano Banana, Genie, Veo, and Lyria.\n\n*We discuss:*\n1. Why model development is not just engineering, but also like Snape’s potions class\n2. Google’s full-stack frontier AI strategy\n3. What PMs do inside a frontier AI lab\n4. Tulsee’s 60-20-20 framework for balancing what works now and what’s almost working\n5. How to write your first eval\n6. The rising value of great PMs\n\n*Brought to you by:* \nWorkOS—Make your app enterprise-ready, with SSO, SCIM, RBAC, and more: https://workos.com/lenny\nDX—Engineering intelligence for the AI era: https://getdx.com/?utm_source=lenny&utm_medium=sponsorship&utm_campaign=q42026\n\n*Episode transcript:* https://www.lennysnewsletter.com/p/what-it-actually-takes-to-build-frontier\n*MCP of all Lenny’s Podcast transcripts:* https://lennysdata.com/\n*Highlights:* https://lennyspodcast.com/mostreplayedmoments\n\n*Where to find Tulsee Doshi:*\n• X: https://x.com/tulseedoshi\n• LinkedIn: linkedin.com/in/tulsee-doshi\n\n*Where to find Lenny:*\n• Newsletter: https://www.lennysnewsletter.com\n• X: https://twitter.com/lennysan\n• LinkedIn: https://www.linkedin.com/in/lennyrachitsky/\n\n*In this episode, we cover:*\n(00:00) Teaser\n(01:08) What people misunderstand about how models are built\n(06:28) Google’s strategy in the AI race\n(09:57) AI safety, monitoring, and strengthening cyberdefenses\n(14:10) Balancing fast launches with great user experiences\n(17:02) Why the model itself has a UX\n(19:21) Why product managers are becoming more valuable\n(21:24) The skills that matter for research PMs\n(23:04) How to build your first eval\n(24:37) Getting better at judging a model’s vibes\n(26:15) Improving skin tone representation with better evals\n(28:25) Evaluating the full experience, not just the model\n(30:38) From crowdsourced flash teams to agent swarms\n(33:13) The 60-20-20 rule for building ahead of model capabilities\n(35:46) Keeping your product adaptable as models improve\n(36:42) What an AI harness actually is\n(37:30) Upskilling PMs through shared skills and workshops\n(41:18) Building the habit of asking, “Can AI do this for me?”\n(42:38) Google’s opportunity to build a personal AI assistant\n(44:10) Burnout, meaningful work, and the pressure to do more\n(47:44) Avoiding AI slop\n(49:30) How AI is changing the PM role\n(51:02) Lightning round and final thoughts\n\n*Referenced:*\n• Nano Banana: https://aistudio.google.com/models/nano-banana\n• Lyria: https://deepmind.google/models/lyria\n• Gemma: https://deepmind.google/models/gemma\n• Gemini Audio: https://deepmind.google/models/gemini-audio\n• Severus Snape: https://en.wikipedia.org/wiki/Severus_Snape\n• Emmanuel Ameisen on LinkedIn: https://www.linkedin.com/in/ameisen\n• Gemini 4 Argon: our next era of frontier intelligence: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon\n• Inside OpenAI | Logan Kilpatrick (head of developer relations): https://www.lennysnewsletter.com/p/inside-openai-logan-kilpatrick-head\n• Madhavi Sewak on LinkedIn: https://www.linkedin.com/in/madhavisewak\n• Wiz: https://www.wiz.io\n• Scan for Good: Using AI to discover and fix high-priority exposures across public services and critical infrastructure: https://www.wiz.io/blog/scan-for-good-critical-ai-exposures\n• All-In: Trump’s Super Intelligence Summit, AI Safety Accord, GDP Beats, Midterm Predictions: https://www.youtube.com/v/ZJKs08oU1zg\n• Google AI Studio: https://aistudio.google.com/onboarding\n• Dots: https://chatgpt.com/features/dots\n• Genie: https://deepmind.google/models/genie\n• Veo: https://aistudio.google.com/models/veo\n• Omni: https://gemini.google/overview/video-generation\n• Flow: https://flow.google.com\n• NotebookLM: https://notebook.google.com\n• Antigravity: https://antigravity.google/\n• Eli Collins on LinkedIn: linkedin.com/in/elidcollins\n• Developing the Monk Skin Tone Scale: https://skintone.google/the-scale\n• Michael Bernstein on LinkedIn: https://www.linkedin.com/in/mibernstein\n...References continued at: https://www.lennysnewsletter.com/p/what-it-actually-takes-to-build-frontier\n\n*Recommended books:*\n• Exhalation: https://www.amazon.com/Exhalation/dp/1529014492\n• Creativity, Inc.: Overcoming the Unseen Forces That Stand in the Way of True Inspiration: https://www.amazon.com/Creativity-Inc-Expanded-Overcoming-Inspiration/dp/0593594649\n• Throne of Glass: https://www.amazon.com/Throne-Glass-1/dp/1639730958\n• A Court of Thorns and Roses: https://www.amazon.com/Court-Thorns-Roses-Sarah-Maas/dp/1635575567\n\n_Production and marketing by https://penname.co/._\n_For inquiries about sponsoring the podcast, email podcast@lennyrachitsky.com._\n\nLenny may be an investor in the companies discussed.",
+    "channelTitle": "Lenny's Podcast",
+    "publishDate": "2026-11-08T13:30:30Z",
+    "duration": "PT58M33S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/qGf2Yvan4Wg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Logan Kilpatrick"
   },
   {
     "id": "6vET43mRVHU",
@@ -884,6 +1258,23 @@
     "person": "Romain Huet"
   },
   {
+    "id": "VnNSjxvRBKA",
+    "company": "cursor",
+    "category": "cursor",
+    "title": "City Council Meeting – November 2, 2026 | Sanger, Texas",
+    "description": "Sanger City Council meetings are held on the first and third Monday of each month at 7 PM at the Sanger Historical Church, with work sessions starting at 6 PM. \n\nView upcoming meeting dates, agendas, and City Council information at www.sangertexas.org.",
+    "channelTitle": "City of Sanger, Texas",
+    "publishDate": "2026-11-03T17:39:36Z",
+    "duration": "PT1H14M37S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/VnNSjxvRBKA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Aman Sanger"
+  },
+  {
     "id": "OpzF1QlZqUY",
     "company": "openai",
     "category": "openai",
@@ -984,6 +1375,23 @@
       "height": 720
     },
     "person": "Jenny Wen"
+  },
+  {
+    "id": "2YWfVGpVtvc",
+    "company": "openai",
+    "category": "openai",
+    "title": "FULL: Sam Altman Announces OpenAI Partnership With ADNOC & G42 to Transform Energy Operations | AC1B",
+    "description": "ADNOC CEO Sultan Al Jaber warns that nearly one billion barrels of oil have been drained from global inventories following disruptions in the Strait of Hormuz. Speaking at ADIPEC in Abu Dhabi, he highlights rising shipping costs and shrinking energy reserves. OpenAI CEO Sam Altman also announces an AI partnership with ADNOC and G42, discussing GPT-6, future AI models and the transformation of the energy industry. For more details, watch our story and subscribe to our channel, DRM News.\n\n\"People Remain in Control of the Future\" Sam Altman Warns Against Handing Decisions to AI\nSam Altman Announces OpenAI Partnership With ADNOC and G42 to Transform Energy Operations\nSam Altman Discusses GPT-6 and Future AI Models as OpenAI Expands Partnership With UAE\nNearly 1 Billion Oil Barrels Drained as ADNOC CEO Warns of Hormuz Crisis at ADIPEC Summit\n\nADNOC CEO Sultan Al Jaber speech, Strait of Hormuz oil disruption, global oil inventories crisis, nearly one billion oil barrels, ADIPEC 2026 Abu Dhabi, Sam Altman ADIPEC speech, OpenAI ADNOC G42 partnership, Sam Altman GPT-6 announcement, OpenAI Frontier ADNOC agreement, global energy security crisis, oil shipping costs Hormuz, Iran war oil supply disruption, Sam Altman AI energy future, ADNOC latest news, global oil market breaking news\n\nUSN\nADOWJTST4\n\n#ADIPEC2026 #ADIPEC #AbuDhabi #SultanAlJaber #ADNOC #EnergySummit #EnergySecurity #GlobalEnergy #OilAndGas #EnergyInnovation #UAE #EnergyMarkets #BreakingNews #DRMNews\n\nLIVE: ADIPEC 2026 Opens in Abu Dhabi as Global Energy Leaders Gather for Major Summit | AF1B\n---------------------------------------------------------\nWelcome to DRM News – your go-to source for breaking news and expert analysis on global affairs, showbiz, sports, AI, financial markets, and more. We believe that democracy dies in darkness, and we're committed to informing and educating you with unbiased, fact-based reporting.\n\nAt DRM News, we operate independently, without influence from corporations, advertisers, or governments. We cover the stories that matter – even the ones others avoid – because you deserve the truth.\n\nGot a story idea or valuable feedback? 💡 Send us an email at info@newsdrm.com\n — whether it’s a tip, your opinion, or a topic you’d like to see covered.\n\n🔔 Subscribe for daily updates\n👍 Like, share, and comment to join the conversation\n📢 Your voice matters – let us know what you think!\n\n#BreakingNews #InternationalNews #AI #Sports #Showbiz #FinancialMarkets #DRMNews\n\nDRM News YouTube Channel is managed by Dot Republic Media, All Copyrights Reserved.   \n\nSubscribe to our channel for all the latest updates: https://youtube.com/@DRMNewsInternational?si=DAEwvoAQi_fcsvQp\n\nLike our Facebook Page: https://www.facebook.com/profile.php?id=61561643204325\n\nFollow us on Instagram: https://www.instagram.com/drmnews_/",
+    "channelTitle": "DRM News",
+    "publishDate": "2026-11-02T08:17:41Z",
+    "duration": "PT21M21S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/2YWfVGpVtvc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Kevin Weil"
   },
   {
     "id": "4P4fZJM1bfg",
@@ -1496,6 +1904,23 @@
     "person": "Kevin Weil"
   },
   {
+    "id": "g6KkuUz96Dc",
+    "company": "openai",
+    "category": "openai",
+    "title": "Fireside Podcast 🔥 Recalibrate",
+    "description": "Hey there!\n\nEnjoy this hour-long session of us yapping about everything from absolute nonsense to deep conversations, and everything in between.\n\nWe filmed this in September during our retreat in Copacabana, a coastal town on the Central Coast near Sydney, while doing Vinh Giang’s Recalibrate Program together.\n\nIt was such a fun time. Hope you enjoy our little fireside chat from the last night of the retreat!",
+    "channelTitle": "Ginnie ZY Lee",
+    "publishDate": "2026-10-22T14:55:42Z",
+    "duration": "PT1H9M7S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/g6KkuUz96Dc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Jiayi Weng"
+  },
+  {
     "id": "n6vjYrLnpC8",
     "company": "openai",
     "category": "openai",
@@ -1632,6 +2057,23 @@
     "person": "Sam Altman"
   },
   {
+    "id": "RN9UyRyCug0",
+    "company": "openai",
+    "category": "openai",
+    "title": "OpenAI DevDay Exchange Tokyo 2026振り返り、配信からショート動画を作成するシステムを作成した、今日のAIニュースを話そう 571日目(10月21日8時30分から)",
+    "description": "0:00 開始挨拶・今日のテーマ\n2:10 料金表示の話題\n4:21 参加レポートでイベントを振り返る\n6:32 ChatGPTプラグインによるUI拡張\n8:43 Agents APIの使いどころ\n10:22 Codexによる脆弱性対応の紹介事例\n14:44 参加者のポストを時系列で確認\n17:59 開会挨拶・発表内容の振り返り\n27:14 SpacesとDot・業務別Dotの使い方\n34:52 エージェントとハーネスの関係\n37:35 分析→修正→検証のループ\n38:40 複数エージェントの役割分担\n41:23 中間管理を増やしすぎない構成\n43:33 共有作業ログと引き継ぎ\n45:11 内部モデルの数学評価の紹介\n47:22 プラグインの発見・利用・継続\n50:38 試したいプラグインとSign in with ChatGPT\n51:11 共有ToDo・MCPとチーム利用の例\n【配信ルール】\n・チャットはなんでもあり。自由にチャットしてください\n・〇〇してほしいというリクエストも募集\n\n【2026年の目標】\n・AIツールの自作・公開と検証\n・チャンネル登録者数5,000人（毎日AIニュースチャンネル）\n・Kaggle金メダルと本の執筆\n\n▶︎ Discordサーバー\n最新のニュースを共有するbotなどがあります。メンバーでの情報交換もどうぞ。ぜひ参加ください。\nhttps://discord.gg/V7FFMAkzTP\n\n▶︎ 毎日のニュースチャンネル\n次のチャンネルで毎日AIニュースを配信しています。こちらもチャンネル登録お願いします。\nhttps://www.youtube.com/@AI%E9%81%93%E5%A0%B4-%E5%8B%95%E7%94%BB\n\n▶︎ お便り、ご要望は次のフォームからどうぞ\nhttps://forms.gle/Wesiv2WtFr6NGjfG8\n\n▶︎プロフィール\nhttps://note.com/currypurin/n/n7068831799a5\n\n▶︎ twitter\nhttps://twitter.com/currypurin\n\n▶︎ カレーちゃんのブックマーク\nhttps://b.hatena.ne.jp/currypurin/bookmark",
+    "channelTitle": "カレーちゃんのAI道場",
+    "publishDate": "2026-10-21T12:56:02Z",
+    "duration": "PT1H10M14S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/RN9UyRyCug0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Romain Huet"
+  },
+  {
     "id": "NeagXZzmUMY",
     "company": "openai",
     "category": "openai",
@@ -1749,6 +2191,23 @@
       "height": 360
     },
     "person": "Marc Andreessen"
+  },
+  {
+    "id": "biuu1ALOy3A",
+    "company": "openai",
+    "category": "openai",
+    "title": "What’s Really New with OpenAI?",
+    "description": "Host Jason Michael Perry (https://jasonmperry.com/)   sits down with Ben Slavin, an AI entrepreneur and researcher, to unpack what OpenAI’s DevDay 2025 conference really means. From Sora 2, the next-generation AI video tool, to ChatGPT 5, and connectors, they explore how OpenAI is shifting from product to platform and what that means for developers, creators, and the broader ecosystem. Head to wypr.org/podcast/thoughts-on-tech-things for more information about what was discussed and to subscribe to Jason's newsletter. Thanks to the team at WYPR, producer Sam Bermas-Dawes, and Myrna Martinez, Head of Operations and Marketing at PerryLabs.",
+    "channelTitle": "WYPR 88.1 FM Baltimore",
+    "publishDate": "2026-10-19T14:52:27Z",
+    "duration": "PT25M46S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/biuu1ALOy3A/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Miqdad Jaffer"
   },
   {
     "id": "pghPbNF9o88",
@@ -2735,6 +3194,23 @@
       "height": 720
     },
     "person": "Sam Altman"
+  },
+  {
+    "id": "q6I7p8IdWTo",
+    "company": "openai",
+    "category": "openai",
+    "title": "Friday Khutba - [06] Ma'ad - Sheikh Jaffer H. Jaffer",
+    "description": "20th Rabi Al Thani 1448 H\n2nd October 2026",
+    "channelTitle": "Masumeen Islamic Centre",
+    "publishDate": "2026-10-03T20:13:43Z",
+    "duration": "PT25M6S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/q6I7p8IdWTo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Miqdad Jaffer"
   },
   {
     "id": "G2rP6W8_fYE",
@@ -4588,6 +5064,23 @@
       "height": 720
     },
     "person": "Sam Altman"
+  },
+  {
+    "id": "QJNSAq8lIl0",
+    "company": "openai",
+    "category": "openai",
+    "title": "OpenAI Navier-Stokes Claim: Full Technical Deep Dive",
+    "description": "Comprehensive technical podcast deep dive on OpenAI's Navier-Stokes claim, the multi-agent sprint methodology, the concurrent Euler releases, and community verification.",
+    "channelTitle": "Latent AI",
+    "publishDate": "2026-09-10T14:56:48Z",
+    "duration": "PT23M55S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/QJNSAq8lIl0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Miqdad Jaffer"
   },
   {
     "id": "4R0X9dURfFg",

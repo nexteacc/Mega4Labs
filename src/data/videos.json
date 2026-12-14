@@ -1,5 +1,175 @@
 [
   {
+    "id": "pulYd05mBgU",
+    "company": "openai",
+    "category": "openai",
+    "title": "EP362. NeoCloud 危機啟動、OpenAI 的大反擊、多 Agent 的正確用法 | M觀點",
+    "description": "無論你是旅遊還是出差，到國外上網不用再那麼麻煩了！\n由 NordVPN 所推出的 Saily eSIM 服務，真的方便好用\n下載 Saily eSIM 的 APP，在裡面購買並且啟用，eSIM 就可以開始作用\n超過 200 個地區可使用，還可以幫你追蹤網路使用量\n立刻點及專屬連結下載 Saily APP，並在結帳時使用優惠代碼 [miula]，立即享有專屬 eSIM 方案 85 折優惠！\nM觀點 X Saily eSIM - https://saily.com/miula\n#SailyeSIM\n---\nEP362. NeoCloud 危機啟動、OpenAI 的大反擊、多 Agent 的正確用法 | M觀點\n---\n(00:00) EP362 預告\n(05:26) 業配時間：Saily eSIM\n(10:44) 第一個話題：NeoCloud 危機啟動\n(35:52) 第二個話題：OpenAI 的大反擊\n(52:42) 第三個話題：多 Agent 的正確用法\n---\nM觀點資訊 \n---\n科技巨頭解碼: https://bit.ly/3koflbU\nM觀點 Telegram - https://t.me/miulaviewpoint\nM觀點 IG - https://www.instagram.com/miulaviewpoint/\nM觀點Podcast - https://bit.ly/34fV7so\nM報: https://bit.ly/345gBbA\nM觀點YouTube頻道訂閱 https://bit.ly/2nxHnp9\nM觀點粉絲團 https://www.facebook.com/miulaperspective/\n任何合作邀約請洽 miula@outlook.com",
+    "channelTitle": "M觀點",
+    "publishDate": "2026-12-14T05:22:03Z",
+    "duration": "PT1H14M19S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/pulYd05mBgU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+    },
+    "person": "Kevin Weil"
+  },
+  {
+    "id": "drOg1MMECHI",
+    "company": "anthropic",
+    "category": "anthropic",
+    "title": "Extended Interview: Anthropic CEO Dario Amodei",
+    "description": "Dario Amodei, the man behind Anthropic's $1.5 trillion IPO, discusses AI's risks and benefits, its capacity for medical breakthroughs, and the need for guardrails to slow recursive self-improvement.\n\n00:00 Introduction: Young Dario\n05:32 Encountering AI\n08:39 Leaving OpenAI\n12:30 How surprisingly simple AI turns out to be\n15:43 Anthropic’s positive vision\n18:38 The benefit of the tech itself\n28:13 The risks at the AI frontier\n31:05 Race to the top\n35:10 What about China?\n40:26 The recursive self-improvement problem\n44:02 So what should happen?\n48:36 President Trump’s “too super” super intelligence\n53:44 Could a “normal technology” kill us all?\n1:00:15 What else could super intelligence be capable of?\n1:03:39 “Sinners in the hands of an angry Claude”\n1:08:38 The handover anxiety \n1:17:03 The archetype of a tragic hero?\n\n\"60 Minutes\" is the most successful television broadcast in history. Offering hard-hitting investigative reports, interviews, feature segments and profiles of people in the news, the broadcast began in 1968 and is still a hit, over 50 seasons later, regularly making Nielsen's Top 10.\n\nSubscribe to the \"60 Minutes\" YouTube channel: https://youtube.com/60minutes\nWatch full episodes: https://cbsnews.com/60-minutes/full-episodes/\nGet more \"60 Minutes\" from \"60 Minutes: Overtime\": https://cbsnews.com/60-minutes/overtime/\nFollow \"60 Minutes\" on Instagram: https://instagram.com/60minutes/\nLike \"60 Minutes\" on Facebook: https://facebook.com/60minutes\nFollow \"60 Minutes\" on X: https://twitter.com/60Minutes\nSubscribe to our newsletter: https://cbsnews.com/newsletters/\nDownload the CBS News app: https://cbsnews.com/mobile/\nTry Paramount+ free: https://paramountplus.com/?ftag=PPM-05-10aeh8h\n\nFor video licensing inquiries, contact: licensing@veritone.com",
+    "channelTitle": "60 Minutes",
+    "publishDate": "2026-12-14T00:35:49Z",
+    "duration": "PT1H21M1S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/drOg1MMECHI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Dario Amodei"
+  },
+  {
+    "id": "U6PNWT8GHhM",
+    "company": "google",
+    "category": "google",
+    "title": "Demis Hassabis: Google Invented 90% of Today's AI. OpenAI Scaled It.",
+    "description": "Google DeepMind's CEO says Google \"kind of invented about 90% of the technologies that everybody's using today.\" Then he explains why OpenAI got to scale first.\n\n\"Whether it's transformers, of course most famously, the architecture behind all the LLMs, or AlphaGo... we've invented all this technology, but then maybe we were, in hindsight, a little bit slow to commercialize it and scale it. And that's what OpenAI and others did very well.\" - Demis Hassabis, Nobel laureate and CEO of Google DeepMind, speaking to CNBC.\n\nThis is the full CNBC \"The Tech Download\" episode (52 minutes). The Demis Hassabis interview runs from about 5:26 to 47:13, with the hosts' analysis around it. Here is what he actually says:\n- Gemini 3 has \"put us back near the top of the leaderboards where we feel we belong,\" and he feels Google can stay there\n- AI will be like the Industrial Revolution \"but maybe 10 times bigger, 10 times faster,\" with huge disruption that needs new economic models\n- Chinese labs are closer to the Western frontier than expected and \"maybe only a matter of months behind at this point.\" The open question is whether they can invent something new\n- What current systems still lack: long-term planning, better reasoning and a world model that understands the physics of the world\n- He still puts AGI about five to ten years away\n- For 2026 he expects agentic systems to \"start becoming reliable enough to be useful,\" plus robotics progress and AI assistants on devices\n- If AI goes well, \"the next 10 years could usher in a new golden age of scientific discovery\"\n\nIf you're building on AI, this is the clearest account yet of why the people who invented it didn't ship it first, and what they're doing about it.\n\nChapters:\n0:00 Intro: Google DeepMind season of The Tech Download\n5:26 Demis Hassabis on AI's current capabilities and future\n9:56 How AI learns physical reality\n12:09 AGI in 5-10 years, and energy\n15:25 Societal transformation, disruption, and unwinding\n22:06 Hosts debate AI's future: language, physics and robots\n26:28 Google's comeback in the intense AI race\n28:28 Market exuberance and Google's financial strength\n32:19 Geopolitics: China's rapid catch-up in AI\n34:27 Hosts analyze China's AI and Google's financial edge\n38:08 How DeepMind powers Google's AI products and edge devices\n41:17 Google's vision and the NVIDIA partnership\n45:05 AI's golden age of discovery\n47:13 Hosts discuss Google AI's advantage and OpenAI pressure\n\nSource: \"The Man Behind Google's AI Machine,\" The Tech Download, CNBC International, published 15 January 2026.\nOfficial episode: https://www.youtube.com/watch?v=q6fq4_uP7aM\nOfficial channel: https://www.youtube.com/channel/UCo7a6riBFJ3tkeHjvkXPn1g\nShared for educational purposes. Not affiliated with or endorsed by CNBC, Google, Google DeepMind or Demis Hassabis. All rights belong to the original owners.\n\nJoin the DigitalFoundry WhatsApp channel for daily AI updates: https://whatsapp.com/channel/0029Vb8tme0LNSa3RTLvWO44\n\nSubscribe to DigitalFoundry for more conversations with the people building AI, and turn on notifications so you don't miss the next one.\n\n#DemisHassabis #GoogleDeepMind #Gemini #OpenAI #AI #CNBC #TheTechDownload",
+    "channelTitle": "DigitalFoundry",
+    "publishDate": "2026-12-10T15:00:24Z",
+    "duration": "PT52M36S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/U6PNWT8GHhM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Demis Hassabis"
+  },
+  {
+    "id": "mrzvdHwL0rE",
+    "company": "anthropic",
+    "category": "anthropic",
+    "title": "Meisterwerke: »Alles zerfällt« von Chinua Achebe. Mit Wolfgang M. Schmitt und Bafta Sarbo",
+    "description": "Wolfgang M. Schmitt im Gespräch mit Bafta Sarbo über »Alles zerfällt« von Chinua Achebe\n\nTeil der Reihe »Meisterwerke der Literatur und was sie uns lehren«\nhttps://www.youtube.com/playlist?list=PLsfw7Ycfs8uFaO7EQWtLZuaO-8hdKovVd\n \n© Eine Veranstaltung des Literaturforums im Brecht-Haus\n\nwww.lfbrecht.de\nSocial Media: @lfbrecht\nTelegram-Kanal: https://t.me/literaturforumimbrechthaus\n\nHier unseren Newsletter abonnieren: https://lfbrecht.de/kontakt/newsletter/\n\nFragen, Anregungen, Lob und Kritik: feedback@lfbrecht.de\n\nDer Livestream ist kostenlos. Wir freuen uns über eine Spende: https://lfbrecht.de/spenden",
+    "channelTitle": "Literaturforum im Brecht-Haus",
+    "publishDate": "2026-12-10T08:44:18Z",
+    "duration": "PT1H35M41S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/mrzvdHwL0rE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Jenny Wen"
+  },
+  {
+    "id": "VwKJVavqmqA",
+    "company": "google",
+    "category": "google",
+    "title": "Why Everyone Is Switching to Gemini Neon | Google's Logan Kilpatrick",
+    "description": "Suhail Doshi told me Gemini 4 Neon changed the course of his company in a week. He almost never talks about a new model like that, so I asked him what his team was suddenly able to do that they couldn’t before.\n\nI brought on Suhail and Logan Kilpatrick from Google DeepMind to talk about what actually changed: how Neon helped Suhail’s team write GPU code they’d hit a wall on, how people inside Google are running coding agents in loops, and where I’d actually start using Neon: Antigravity, AI Studio, or the Gemini app.\n\nWe also get into whether vibe coding is giving way to something different: instead of prompting, waiting, and prompting again, you give an agent a goal and a way to tell if its work is getting better.\n\nV2: https://v2.video/\nMy newsletter: https://learn.agentnative.inc/\n\nFOLLOW ME\nX: https://x.com/rileybrown\nInstagram: https://www.instagram.com/realrileybrown/\nTikTok: https://www.tiktok.com/@rileybrown.ai\n\nFollow Logan Kilpatrick: https://x.com/OfficialLoganK\nFollow Suhail Doshi: https://x.com/Suhail\n\nFOLLOW AGENT NATIVE\nX: https://x.com/agentnative_\nInstagram: https://www.instagram.com/agent_native/\n\nCHAPTERS\n00:00 Intro\n01:01 Why Suhail Called Neon the Model of the Year\n03:24 The GPU Code His Team Couldn’t Crack\n04:33 Is AI Starting to Improve Its Own Work?\n05:47 What Logan Is Seeing Inside Google\n09:30 Suhail’s Theory About Anthropic\n13:07 Antigravity vs. AI Studio vs. the Gemini App\n15:23 How Suhail Actually Uses Neon\n16:33 Hydrogen, Neon, Carbon, and Argon\n20:49 Using AI to Run Research Experiments\n22:35 How Google Runs Coding Agents in Loops\n27:15 Why Suhail Uses More AI and Fewer Apps\n31:27 Can Gemini Edit My Videos?\n35:21 Nano Banana 3 and Google’s Model Names\n37:10 How Teams Share What They Learn From AI\n41:45 How to Give an Agent a Better Goal\n\n*Recording note: Nano Banana 3 launched Dec. 8, after we recorded.",
+    "channelTitle": "Riley Brown",
+    "publishDate": "2026-12-09T19:51:27Z",
+    "duration": "PT42M50S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/VwKJVavqmqA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Logan Kilpatrick"
+  },
+  {
+    "id": "hf9FpE1YB8M",
+    "company": "openai",
+    "category": "openai",
+    "title": "OpenAI CEO Sam Altman on AI, the Future of Work & Human Potential",
+    "description": "OpenAI CEO and Co-Founder Sam Altman joins Operation HOPE Founder and CEO John Hope Bryant for a conversation about artificial intelligence (AI), the future of work, economic opportunity, and the impact of AI on humanity.\n\nAs AI transforms business, education, and everyday life, Altman explores its potential to expand human capabilities, create new economic opportunities, and reshape capitalism. The conversation also examines AI’s impact on jobs, financial security, entrepreneurship, privacy, and human agency, including how society can ensure that technological progress benefits people and keeps humans in control of their futures.",
+    "channelTitle": "Operation HOPE",
+    "publishDate": "2026-12-09T19:00:05Z",
+    "duration": "PT22M1S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/hf9FpE1YB8M/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Sam Altman"
+  },
+  {
+    "id": "yXDQ3dKVqxc",
+    "company": "openai",
+    "category": "openai",
+    "title": "Kevin Roose on AI Lab Rivalries, the Doomers, and the Future of Work",
+    "description": "Help us keep the conversations going in 2027. Donate to Conversations with Tyler: https://mercatus.donorsupport.co/page/cowenconvos27?utm_source=podcast&utm_medium=podcast&utm_campaign=eoy_cwt_2027&utm_content=show-notes\n\nKevin Roose spent years as one of the New York Times's primary tech correspondents, broke the viral \"Sydney\" story about Bing's unhinged chatbot persona, and now co-hosts a new AI podcast with Casey Newton called Machine Gods. His new book, The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence, was built on interviews with more than 150 people inside the major AI labs. Roose's central finding is less flattering than the official founding myths suggest: the defining force behind OpenAI and Anthropic wasn't a contest of ideas about how to build AGI safely, but old-fashioned personal rivalry, distrust, and spite between a small number of people who, in some cases, can barely stand to be in the same room.\n\nTyler and Kevin discuss who really built OpenAI, personal grudges driving the major labs, what people inside them actually find fun day to day, whether the doomers enjoy being in on a secret and whether they've become the field's real accelerationists, why only the US and China are seriously in the AGI race, why Google fumbled its early LLM lead, Demis Hassabis's uncertain new role, Meta's AI agent Muse, Elon's space-based data center ambitions, who actually fixed GPT-4 at the eleventh hour, whether the OpenAI talent-drain narrative is overstated, whether Anthropic can survive openly discussing existential risk, why markets aren't pricing in any of this, whether AI labs will eventually feel like normal companies, how the OpenAI Foundation should give away its money, what higher education should look like in fifteen years, why the media was so slow to cover GPT-4, the risk of audience capture at NPR, why Roose is bullish on audio and video over text, why he wants Claude to read his book, why he never wants Sydney back, the coming wave of AI wearables and recording panopticons, his own uneasy reputation inside AI training data, a detour into his first book on Liberty University, what surprised Tyler most in the book, how Tyler stays so optimistic, and more.\n\nRecorded September 21st, 2026.\n\nTranscript and links: https://conversationswithtyler.com/episodes/kevin-roose/\n\nStay connected:\nFollow us on X, IG, and Facebook: @cowenconvos\nhttps://www.twitter.com/cowenconvos\nhttps://www.facebook.com/cowenconvos\nhttps://www.instagram.com/cowenconvos\n\nSign up for our newsletter: https://mercatus.tfaforms.net/5060931\n\nJoin us on Discord: https://discord.gg/JAVWP7vTxt\n\nhttps://conversationswithtyler.com\n\nhttps://mercatus.org\n\nTimestamps\n00:00:00 - Support CWT\n00:02:11 – On the early years of OpenAI\n00:11:51 – On the AI doomers\n00:16:34 – On Google and AI\n00:22:11 – On Meta and AI\n00:25:14 – On Elon, space, and AI\n00:28:25 – On personnel shuffling at AI companies\n00:30:03 – On AI and existential risk\n00:33:23 – On whether AI labs will feel normal\n00:37:01 – On philanthropy and AI\n00:37:00 – On the future of higher education\n00:43:54 – On the media's slow AI coverage\n00:49:56 – On content creation in the age of AI\n00:56:47 – On Sydney, AI hardware, and trust\n01:01:12 – On Liberty University vs. Brown University\n01:04:20 – On what’s next\n\nEpisode Credits\nHost: Tyler Cowen\nLead Producer: Jeff Holmes\nProducers: Melody Hansen\nVideo Editor: Dallas Floer\nAudio Editor: Sydney Gordon\nTranscript Editor: Mary Horan\nHead of Production: Dallas Floer",
+    "channelTitle": "Conversations with Tyler",
+    "publishDate": "2026-12-09T11:59:30Z",
+    "duration": "PT1H9M28S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/yXDQ3dKVqxc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Kevin Weil"
+  },
+  {
+    "id": "jqqFdn_EB6E",
+    "company": "anthropic",
+    "category": "anthropic",
+    "title": "Daniela Amodei on Jacob Coxon, Jensen Huang, and Where She Differs From Dario",
+    "description": "2026 has been a remarkable year for AI. There have been mind-boggling advancements, world-altering controversies, and extensive discussion around the technology’s implications for safety and the economy. Anthropic has been central to many of the industry’s biggest stories. It fought with the US Department of War over AI use in the military. One of its researchers quit the company, said frontier labs were “gambling with our lives,” and was backed up by other employees. And just a few weeks ago, Anthropic went public in the largest IPO on record.\n\nDaniela Amodei is president of Anthropic and one of the company’s seven co-founders. Along with her brother Dario, she helped build Anthropic from a small group of safety-focused OpenAI defectors into one of the industry’s leading model makers. As the company enters the final stretch of a momentous year, questions around cybersecurity, encryption, and existential risk have never felt more pressing. Where does the company go next—and how does it do so responsibly? In conversation with Nicholas Thompson, CEO of The Atlantic, Amodei explains why she’s still optimistic about the technology’s future, Anthropic’s fascination with exploring AI consciousness, and where she and Dario differ the most.\n\nRecorded live in Malibu, California. Edited for clarity.\n\nProduced independently of The Atlantic’s editorial staff.\n\n02:52 What’s going on with the NSA and encryption\n09:43 Jensen Huang and the right way to do chip export controls\n13:22 Why Anthropic formed a public benefit corporation\n17:16 Will AI shut young people out of work?\n21:17 Anthropic’s relationship with the US government\n23:59 Jacob Coxon’s resignation\n31:07 How Anthropic thinks about Claude’s personality\n39:02 Why Anthropic is so interested in AI consciousness\n42:02 What recursive self-improvement looks like inside the company\n45:46 Where Daniela and Dario differ on AI risk\n49:36 What will change the American public’s mind about AI?\n53:47 How Daniela plans to give away her company shares\n\n---\nNicholas Thompson is the CEO of The Atlantic, author of the best-selling book “The Running Ground,” and host of The Most Interesting Thing in Tech video series and The Most Interesting Thing in AI podcast. He was previously the editor-in-chief of WIRED and the editor of NewYorker.com. A competitive runner, Nicholas is an American age-group record holder in the 50k run.\n\nSubscribe for weekly insights on technology, artificial intelligence, and the future of media.\n---\nSubscribe to the Most Interesting Thing in AI podcast: https://podcasts.apple.com/us/podcast/the-most-interesting-thing-in-a-i/id1783154139\n\nLinkedIn: https://www.linkedin.com/in/nicholasxthompson/\nTikTok: tiktok.com/@nxthompson\nThreads: https://www.threads.com/@nxthompson\nX: https://x.com/nxthompson\nFacebook: https://www.facebook.com/nxthompson",
+    "channelTitle": "Nicholas Thompson",
+    "publishDate": "2026-12-09T10:00:28Z",
+    "duration": "PT56M22S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/jqqFdn_EB6E/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Daniela Amodei"
+  },
+  {
+    "id": "G7MF3xXwti8",
+    "company": "google",
+    "category": "google",
+    "title": "Demis Hassabis in Conversation with MIT President Sally Kornbluth (December, 2026)",
+    "description": "Special conversation between Nobel laureate Demis Hassabis and MIT President Sally Kornbluth.\n \nHosted by the McGovern Institute for Brain Research, this discussion explored extraordinary advances in artificial intelligence, the relationship between AI and our understanding of the human brain, and the potential for these technologies to transform scientific discovery, medicine, and society. \n \nDemis Hassabis is the co-founder and Chair of Google DeepMind, the founder and CEO of Isomorphic Labs, and the Chief Scientist of Alphabet. He was awarded the 2024 Nobel Prize in Chemistry for his pioneering work on protein structure prediction.",
+    "channelTitle": "McGovern Institute",
+    "publishDate": "2026-12-08T17:57:52Z",
+    "duration": "PT48M15S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/G7MF3xXwti8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Demis Hassabis"
+  },
+  {
+    "id": "ZPI3mzkW7wE",
+    "company": "openai",
+    "category": "openai",
+    "title": "How to Turn Long Videos Into Viral Shorts With AI (Full Guide)",
+    "description": "AI short-form video editing: turn long videos into captioned shorts and schedule them\n\n🎁 Get our premium AI courses free for life:\n👉 https://myaiforthat.com/supporters/sign_up\n\nTurn one long interview, podcast or explainer into a batch of vertical shorts with AI. Compare two AI clipping platforms on pricing, features and output quality, then import a video, let AI pick the best moments, and refine each clip: edit captions, reframe to 9:16, use a split layout for two-person interviews, add progress bars and templates, remove backgrounds and export subtitles as SRT. You'll publish or schedule clips to TikTok, Instagram, YouTube Shorts, LinkedIn and X, turn a long video into a blog post or thread with an AI content assistant, and see how idea-to-video tools write the script, add an AI voiceover and match stock footage, with a first look at OpenAI's Sora.\n\n⏱️ Chapters\n0:00 What AI short-form editing can do\n3:03 CapCut Web vs Vidyo.ai: pricing and features\n5:47 The shorts workflow: import, edit, publish\n6:47 Why repurpose long videos into shorts\n9:22 Text to video: from idea to finished video\n13:35 An AI-generated example video\n14:18 Inside InVideo AI: script, voice and plans\n18:43 First look at OpenAI Sora\n26:49 Generative video and creative jobs\n29:24 CapCut Web: long video to shorts\n33:54 Edit captions and text in CapCut\n35:29 Remove backgrounds and chroma key\n38:57 Review the AI cuts and auto reframe\n44:08 CapCut Web pros, cons and pricing\n45:35 Vidyo.ai 2.0 dashboard tour\n47:53 Plans and pricing\n48:41 Connect and publish to social platforms\n52:25 Import a video and generate shorts\n54:30 Edit clips: captions, templates, split layout\n56:37 Cut Magic, subtitles and SRT export\n58:40 Publish or schedule to TikTok\n1:00:04 Chapters: longer landscape clips\n1:01:45 AI content assistant: blogs and threads\n1:03:23 Summary: where AI video editing is heading\n\n⚠️ Recorded in early 2024: Vidyo.ai has since become quso.ai, Sora is now publicly available, and prices and features have changed. Only clip videos you own or have permission to use, and respect stock-footage licences and watermarks.\n\n✍️ Polish AI-generated captions, blog posts and threads with TextSight, an AI writing tool:\nhttps://textsight.ai/?via=myaiforthat\nThis description contains affiliate links. We may earn a commission at no extra cost to you.\n\n🔔 Subscribe for practical AI tutorials, tested before they are taught.\n\n🚀 Go Further\n📚 All courses: https://myaiforthat.com/collections/all\n🎓 Members area: https://myaiforthat.com/supporters/videos\n\n📲 Follow MyAiForThat\nYouTube: https://www.youtube.com/@MyAiForThat\nWebsite: https://myaiforthat.com\n\n⭐ Enjoying our lessons? Leave a review:\nhttps://www.trustpilot.com/review/myaiforthat.com\n🤝 Partnerships: partners@myaiforthat.com\n🛟 Member support: support@myaiforthat.com\n\n🔥 Film once. Let AI find the shorts.\n\n#PromptWriting #MyAiForThat #AITools #LearnAI #AITutorial #ShortFormVideo",
+    "channelTitle": "MyAiForThat",
+    "publishDate": "2026-12-07T16:45:17Z",
+    "duration": "PT1H5M49S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/ZPI3mzkW7wE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Jiayi Weng"
+  },
+  {
     "id": "y2ppBniiGkk",
     "company": "anthropic",
     "category": "anthropic",
@@ -15,6 +185,23 @@
       "height": 720
     },
     "person": "Jenny Wen"
+  },
+  {
+    "id": "L-bVNuS1x2k",
+    "company": "cursor",
+    "category": "cursor",
+    "title": "被收購前跳車！前 Cursor 設計主管為什麼離開矽谷、搬來台北是 Grok Bot 推薦？｜Ryo Lu【塞掐 Side Chat】E435",
+    "description": "*有 CC 字幕，可以在畫面右下角選項開啟*\n同步上架各大 Podcast 平台，趕快追蹤起來：https://open.firstory.me/user/sidechat/platforms\n\n你每天打開的 Notion、讓 AI 直接改程式碼的 Cursor，背後都有 Ryo Lu 參與設計。他在舊金山待了將近十年，最後兩年在 Cursor 看著團隊從二十人長到上千人。今年 8 月，就在 SpaceX 完成收購 Cursor 前幾天，他宣布離職、搬到台北，現在每天在自己做的網頁作業系統 ryOS 裡做新東西，從懷舊的 Mac 介面、時光機瀏覽器，一路做到 YouBike 導航。\n\n本集塞掐邀請到前 Cursor 設計主管 Ryo Lu，聊他從自學電腦、Stripe、Notion 到 Cursor 一路做工具的經歷，也聊他為什麼離開矽谷，以及在 AI 時代做產品的兩條路。\n\n本集來聊：\n- 00:00 本集精彩預告\n- 02:02 小時候夢想當中國的 Bill Gates\n- 07:09 大公司的敏捷開發流程，轉一大圈發現全是空話？\n- 18:16 替 Asana 做出未來願景影片，做完卻更難過？\n- 25:33 從 Notion 的 block 架構看見軟體的共通性\n- 33:45 想做「可以容納一切」的工具\n- 42:36 收到 Ian 承諾「你設計什麼，我兩小時做出來」\n- 50:22 Cursor 的成長速度與工作節奏\n- 53:07 為什麼搬來台灣？連就業金卡都是 AI agent 幫他申請\n- 57:17 ryOS：從一個音效按鈕 App 長成網頁作業系統\n- 59:28 設計師職缺掉最快，AI 會淘汰設計師嗎？\n- 01:07:00 推薦學習電腦史\n\n－－\n\n🎙️ *Podcast《塞掐 Side Chat》給你最新科技趨勢！*\n每週一 1245 深入訪談大人物\n歡迎上各大 Podcast 平台收聽 🔗 https://open.firstory.me/user/sidechat/platforms\n\n喜歡我們的 Podcast 塞掐 Side Chat 嗎？有什麼想法歡迎來信、來訊跟我們說！\n也可以透過 INSIDE 硬塞的 Facebook、Instagram、YouTube 留言給我們。\n\n#RyoLu #Cursor #Notion #Stripe #產品設計 #UIUX #AIagent #ClaudeCode #矽谷 #SpaceX #就業金卡 #VibeCoding #設計師 #ryOS #AI工具 #塞掐Podcast #塞掐SideChat",
+    "channelTitle": "INSIDE 硬塞的網路趨勢觀察",
+    "publishDate": "2026-12-07T04:45:10Z",
+    "duration": "PT1H15M10S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/L-bVNuS1x2k/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Ryo Lu"
   },
   {
     "id": "oXqDllZfe5g",
@@ -49,6 +236,23 @@
       "height": 720
     },
     "person": "Michael Truell"
+  },
+  {
+    "id": "HiH-YiI4D2I",
+    "company": "anthropic",
+    "category": "anthropic",
+    "title": "Double Diamond Dead?, AI Necessary Audit, AI Costs in the UI, Anthropic's Working with AI Report",
+    "description": "Does your product actually need AI? Dan and Nik start with Victor Yocco's four-question audit for product teams and his idea of a \"break-even line\": an AI feature earns its place only when what it gives back (less effort, caught errors, more consistency across people) beats what it costs the user. The hardest question is the last: after a year of using a feature, can people still tell when the AI is wrong? That leads to a discussion of skill atrophy, error rates that make people stop paying attention, and whether knowledge workers will need something like the hand-flying hours pilots log to keep their skills. Then Arin Bhowmick, Chief Design Officer at SAP, argues that budget anxiety and bill shock are UX failures. The hosts talk about how to make AI costs visible and understandable to users. \n\n\nNext, Jeff Humble says AI has made the double diamond obsolete because making things is now cheap and the real cost is waiting. Nik and Dan aren't convinced. They think it depends on how well you already know your users. They also argue that the \"elegant frameworks\" Humble treats as commodities are often what keeps a team aligned for years. Finally, they look at Anthropic's \"Working with AI\" report and Andy Budd's response to it, \"Designers aren't being replaced by AI. They're being replaced by colleagues with AI.\" In the report, engineers are designing interfaces, PMs are running their own research, and executives are prototyping, and then all of them bring the work to designers for cleanup. Is this the desktop-publishing ransom-note era again? And how long can \"good enough\" design hold up before things start to break?\n\n\nLINKS\n\n\nShould You Actually Add AI To That? A Four-Question Audit For Product Teams\n\n\nhttps://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/\n\n\nDesigning Agentic AI Experiences book\n\n\nhttps://link.amazon/B0drPuvFQ\n\n\nEvery click has a price now. Who designs how that \"feels\"?\n\n\nhttps://uxdesign.cc/every-click-has-a-price-now-who-designs-how-that-feels-e3f00b6cabb8\n\n\nThe Double Diamond Meets AI\n\n\nhttps://www.thefountaininstitute.com/blog/double-diamond-ai\n\n\nThe design process is dead. Here's what's replacing it. | Jenny Wen\n\n\nhttps://www.lennysnewsletter.com/p/the-design-process-is-dead-heres-whats-replacing-it\n\n\nAnthropic’s Working with AI Report\n\n\nhttps://www.anthropic.com/research/working-with-ai\n\n\nDesigners aren't being replaced by AI. They're being replaced by colleagues with AI.\n\n\nhttps://andybudd.com/archives/2026/11/designers-aren-t-being-replaced-by-ai-they-re-being-replaced-by-colleagues-with-ai\n\n\nSami Niemelä on the Anthropic Report\n\n\nhttps://lnkd.in/p/gGJpmmDK",
+    "channelTitle": "AI & Design Podcast",
+    "publishDate": "2026-12-03T15:47:29Z",
+    "duration": "PT41M5S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/HiH-YiI4D2I/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Jenny Wen"
   },
   {
     "id": "6QIH8MlYF00",
@@ -170,6 +374,23 @@
     "person": "Kevin Weil"
   },
   {
+    "id": "iXWFxwJ8vaU",
+    "company": "cursor",
+    "category": "cursor",
+    "title": "AI 訓練不再免費！15 億美元和解之後，台灣的機會在哪？｜萬國法律事務所資深合夥律師 林發立【塞掐 Side Chat】E434",
+    "description": "*有 CC 字幕，可以在畫面右下角選項開啟*\n同步上架各大 Podcast 平台，趕快追蹤起來：https://open.firstory.me/user/sidechat/platforms\n\n兩年前林發立律師上塞掐談 AI 著作權時，各國規則都還在模糊地帶。兩年後，圖庫龍頭 Getty Images 聲請破產重整，Anthropic 為了用盜版書訓練模型付出 15 億美元（USD）和解，德國法院也判 AI 音樂平台 Suno 侵權。\n\n林律師把這兩年的觀察寫成新書《娛樂法：AI如何改寫內容產業》，替出版社、藝人與網紅整理訓練資料、生成內容與數位分身的權利問題，還附上一份檢查合約 AI 條款的紅旗清單。\n\n本集塞掐再次邀請到萬國法律事務所資深合夥律師林發立，聊 AI 生成的作品在什麼條件下能受著作權保護、台灣出版業怎麼參與 AI 授權，也聊聲音、肖像與數位分身的授權新市場。\n\n本集來聊：\n- 00:00 本集精彩預告\n- 01:47 這次 AI 衝擊為什麼比 2000 年網路泡沫更大？\n- 04:21 AI 生成物能否受保護：以人的創作為原則\n- 09:33 攝影曾經也被說不是藝術！AI 創作在重演歷史？\n- 12:26 Anthropic 為什麼可以買書、掃描、銷毀？\n- 16:54 台灣出版業如何參與 AI 授權價值鏈\n- 21:03 德國法院判 Suno 侵權與各國見解歧異\n- 24:53 AI 模仿聲音與配音員訴訟\n- 31:22 你的合約裡被埋了 AI 條款嗎？律師的紅旗清單\n- 34:59 小小創作者要怎麼跟 OpenAI、Google 談授權？\n- 38:36 用版本紀錄保存 AI 創作歷程\n- 42:13 讀懂 AI 著作權，律師推薦書單！\n\n－－\n\n🎙️ *Podcast《塞掐 Side Chat》給你最新科技趨勢！*\n每週一 1245 深入訪談大人物\n歡迎上各大 Podcast 平台收聽 🔗 https://open.firstory.me/user/sidechat/platforms\n\n喜歡我們的 Podcast 塞掐 Side Chat 嗎？有什麼想法歡迎來信、來訊跟我們說！\n也可以透過 INSIDE 硬塞的 Facebook、Instagram、YouTube 留言給我們。\n\n#AI著作權 #生成式AI #著作權法 #娛樂法 #林發立 #萬國法律事務所 #Anthropic #AI訓練資料 #數位分身 #聲音授權 #AI短劇 #內容產業 #創作者經濟 #科技新聞 #塞掐Podcast #塞掐SideChat",
+    "channelTitle": "INSIDE 硬塞的網路趨勢觀察",
+    "publishDate": "2026-11-30T04:45:10Z",
+    "duration": "PT46M10S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/iXWFxwJ8vaU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Ryo Lu"
+  },
+  {
     "id": "0Y99PYTaHyI",
     "company": "google",
     "category": "google",
@@ -272,6 +493,57 @@
     "person": "Shane Legg"
   },
   {
+    "id": "6DjJLWiOfdE",
+    "company": "anthropic",
+    "category": "anthropic",
+    "title": "Why a Netflix Designer Gave Up the PM Title | Niyati Gupta",
+    "description": "Most designers assume influence comes with the title, so they wait for someone else to make the call. The ones who actually shape the work have stopped waiting.\n\nNiyati Gupta, a senior product designer at Netflix, left design to be a product manager at Google, then came back. In this episode, you'll learn why most stuck rooms aren't stuck on a disagreement, how to build trust before the crisis arrives, why writing can be a sharper thinking tool than a mockup, and how Netflix runs crits where the designer makes the call.\n\nGet ad-free Design Better episodes, weekly newsletters, and $1,000+ in tools and courses:\nhttps://designbetterpodcast.com/\n\nTopics discussed:\n\nIntroduction (00:00)\nGoogle's PM rotation and what she brought back to design (01:03)\nWriting as a thinking skill (03:50)\nThe swim lanes between designer, PM and engineer are artificial now (04:40)\nDo we still need PMs? Judgment, coordination and accountability (06:53)\nInfluence isn't in your title: trust, shared understanding and the user in the room (10:30)\nA career as one long experiment (13:44)\nStudying design inside an engineering college in India (15:23)\nGoogle's Next Billion Users: building zero to one inside a giant (19:01)\nImmersion sprints in the Philippines and bringing the market home (21:17)\nGoogle vs Netflix: scale versus accountability, taste and judgment (25:50)\nMountain testing and how Netflix runs research (30:35)\nDesigning for the 10-foot screen and the phone (32:03)\nThe discovery problem: helping you decide faster with confidence (35:45)\nHow Netflix runs design crits: about the work, not the person (40:08)\nTudum, Netflix House and designing for fandom (43:15)\nWhat's inspiring Niyati right now (44:33)\n\nConnect with Niyati:\nWebsite https://niyatigupta.info/\nLinkedIn https://www.linkedin.com/in/niygup/\n\nMentioned in this episode:\nNetflix TechBlog https://netflixtechblog.com/\nNetflix's Steve Johnson and Rochelle King on Design Better https://designbetterpodcast.com/p/steve-johnson-rochelle-king\n\nConnect with Design Better:\nSubstack https://substack.com/@thecuriositydepartment\nApple Podcasts https://podcasts.apple.com/us/podcast/design-better/id1266839739\nSpotify https://open.spotify.com/show/59RliaMdeDAkEgp9nj1Mkj\n\nThis episode was produced by Podcast Boutique https://www.podcastboutique.com/",
+    "channelTitle": "Design Better",
+    "publishDate": "2026-11-24T16:00:15Z",
+    "duration": "PT47M48S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/6DjJLWiOfdE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Jenny Wen"
+  },
+  {
+    "id": "LA7bT16wB64",
+    "company": "google",
+    "category": "google",
+    "title": "Jensen Huang Is Back. Washington Just Changed the Rules | Deirdre Bosa Live",
+    "description": "Jensen Huang is back as CEO of Nvidia, and Deirdre Bosa argues the rules for how Big Tech and Washington work just changed. General Catalyst's Madhu Namburi on what Jensen faces now, from competition to Nvidia's margins. In an exclusive, OpenAI president Greg Brockman and Cisco president Jeetu Patel unveil a new open-source project that lets systems defend themselves before a patch is ready. Unconventional AI CEO Naveen Rao on what the reversal means for Nvidia's board, and former Nvidia executive Amulya Vishwanath on accountability. Plus, Google's Logan Kilpatrick on why Gemini Neon is catching on with developers. Presented by Factory.\n\nTimestamps\n0:00 Jensen Huang returns, and the market rallies\n0:47 The new rules for Big Tech and Washington\n2:36 General Catalyst's Madhu Namburi\n5:23 What happens to Nvidia's margins?\n7:48 Supercycle or normal cycle?\n9:15 Neoclouds and rising rates\n10:18 How last week's record IPO is trading\n12:28 Will cybersecurity deals keep coming?\n14:48 OpenAI's chart and an exclusive with Cisco\n15:39 Cisco's Jeetu Patel and OpenAI's Greg Brockman\n22:57 Lessons from the Hugging Face incident\n24:48 What Jensen's return means for partners\n26:23 Naveen Rao on Nvidia's board\n29:56 Washington and political risk\n31:31 Open source after Jensen's return\n32:54 Does Jensen's return slow the competition?\n34:17 Former Nvidia executive Amulya Vishwanath\n38:39 Nvidia and the startup ecosystem\n40:02 From the Factory Floor: Google's Gemini Neon\n42:37 Google's ebbs and flows in the AI race\n45:54 Google and open-weight models\n\n#nvidia #jensenhuang #openai\n\n==\nAlphaSpace by Yahoo Finance: A Professional-Grade Investment Platform Built for Everyday Investors.\n👉 https://finance.yahoo.com/about/promos/gold/alphaspace?ncid=100003571",
+    "channelTitle": "Yahoo Finance",
+    "publishDate": "2026-11-23T22:03:49Z",
+    "duration": "PT59M51S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/LA7bT16wB64/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Logan Kilpatrick"
+  },
+  {
+    "id": "E8pRo3stoEg",
+    "company": "cursor",
+    "category": "cursor",
+    "title": "AI 一天生出兩台「夢幻改裝車」，手工卻要做一年？當嚮往變得「廉價」，誰還想親手做一台車？｜Rough Crafts 創辦人、手工重機改裝世界冠軍 Winston【塞掐 Side Chat】E433",
+    "description": "*有 CC 字幕，可以在畫面右下角選項開啟*\n同步上架各大 Podcast 平台，趕快追蹤起來：https://open.firstory.me/user/sidechat/platforms\n\n在國外的改裝機車圈，Rough Crafts 是車媒常報導的台灣品牌。2013 年，Rough Crafts 把一台全黑哈雷運到德國，拿下 AMD 世界手工改裝機車大賽改裝哈雷組冠軍，一台整車要做八個月到一年。今年 4 月，它辦了第一屆台灣速克達改裝冠軍賽，現場不准發動引擎，也不請 showgirl。\n\n本集塞掐邀請到 Rough Crafts 創辦人 Winston 葉韋廷，聊差點被電機系退學的他怎麼走進美國改裝圈，也聊在 AI 一天就能生出兩台改裝車的時代，手工改裝怎麼找到受眾。\n\n本集來聊：\n- 00:00 本集精彩預告\n- 02:29 大學從改愛將 150 開始玩車\n- 09:04 留美的因緣巧合與「真實感」\n- 17:33 台灣加工產業對改裝車的優勢\n- 20:06 驗車制度、民眾檢舉與改裝熱潮下滑\n- 31:28 海外市場比較：日本成為改裝車王者\n- 37:26 整車改裝的工期與獲利\n- 42:51 不怕被 AI 取代，他擔心的是年輕人變麻木\n- 46:33 排氣管頭段直接 3D 列印！師傅手做不到的造型怎麼辦？\n- 51:39 叫 AI 看完近百台作品再設計，結果「有夠無聊」\n- 56:16 不准發動、不准拉轉、不准請 showgirl 的改裝比賽\n- 01:04:48 改機車與改汽車的差異\n\n－－\n\n🎙️ *Podcast《塞掐 Side Chat》給你最新科技趨勢！*\n每週一 1245 深入訪談大人物\n歡迎上各大 Podcast 平台收聽 🔗 https://open.firstory.me/user/sidechat/platforms\n\n喜歡我們的 Podcast 塞掐 Side Chat 嗎？有什麼想法歡迎來信、來訊跟我們說！\n也可以透過 INSIDE 硬塞的 Facebook、Instagram、YouTube 留言給我們。\n\n#RoughCrafts #改裝車 #改裝機車 #重機 #哈雷 #HarleyDavidson #速克達 #3D列印 #工業設計 #台灣製造 #AI設計 #創業 #科技新聞 #塞掐Podcast #塞掐SideChat",
+    "channelTitle": "INSIDE 硬塞的網路趨勢觀察",
+    "publishDate": "2026-11-23T04:45:10Z",
+    "duration": "PT1H8M58S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/E8pRo3stoEg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Ryo Lu"
+  },
+  {
     "id": "coB_LwwhoBo",
     "company": "openai",
     "category": "openai",
@@ -304,6 +576,23 @@
       "height": 720
     },
     "person": "Demis Hassabis"
+  },
+  {
+    "id": "GQUBUANX9rQ",
+    "company": "openai",
+    "category": "openai",
+    "title": "Fireside Chat: Sam Altman×Vinod Khosla and AMA at IIT Delhi | 20 February 2026",
+    "description": "Watch Sam Altman, CEO of OpenAI, in conversation at IIT Delhi. The video features a fireside chat moderated by Vinod Khosla, Co-founder of Sun Microsystems, followed by an AMA with students at the iconic Dogra Hall, IIT Delhi.\n\nOriginal: \"Fireside Chat: Sam Altman×Vinod Khosla and AMA at IIT Delhi | 20 February 2026\" – IIT Delhi – https://youtu.be/IiV9q73YUxI\nLicensed under Creative Commons Attribution (CC BY) as shown on the original YouTube page. Reuploaded unedited for non-commercial education; no endorsement implied. Digital Foundry is not affiliated with IIT Delhi.\n\nJoin our WhatsApp channel for changes and updates:\nhttps://whatsapp.com/channel/0029Vb8tme0LNSa3RTLvWO44\n\ncc-by-reupload:IiV9q73YUxI",
+    "channelTitle": "DigitalFoundry",
+    "publishDate": "2026-11-21T13:00:10Z",
+    "duration": "PT52M54S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/GQUBUANX9rQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Sam Altman"
   },
   {
     "id": "Bnj6vPloe4E",
@@ -389,6 +678,23 @@
       "height": 720
     },
     "person": "Michael Truell"
+  },
+  {
+    "id": "sYdN4b14rHU",
+    "company": "anthropic",
+    "category": "anthropic",
+    "title": "Anthropic崛起史：最强AI背后的矛与盾，布道者与伪君子",
+    "description": "五年时间，冲击万亿美元估值。Anthropic的增长，几乎可以用一条陡峭到难以置信的曲线来形容。在这场商业奇迹背后，是一个充满矛盾的故事：一家因担忧AI失控而诞生的公司，如今却成为了全球AI竞赛中最激进的参与者之一。\n\n故事可以追溯到2014年的百度硅谷实验室。Dario Amodei在语音识别研究中，观察到后来影响大模型发展的Scaling Law规律。几年后，因AI安全、商业化路径与组织信任上的分歧，他与另外六位核心成员集体离开OpenAI，创立Anthropic。\n\n这群曾经担忧AI发展过快的研究者，最终找到了一条独特的商业道路：将安全、可靠与信任转化为企业市场的优势，凭借Claude系列模型、Claude Code与企业业务的扩张，迅速跻身全球AI竞争的中心。\n\n这期视频，我们采访了曾与Dario共事的研究者，以及投资人、科技媒体人和行业人士，还原这段从技术探索到商业爆发的历史。特殊的治理架构、巨额算力投入，以及与云巨头复杂的资本关系，也构成了Anthropic的另一面。\n\n成功也并没有消解Anthropic诞生时的矛盾，它警告强大AI带来的风险，自己却不断加速。它试图建立安全边界，又必须面对监管、政府合作与商业利益的现实。随着规模和权力增长，最初的使命，究竟还能在多大程度上决定它的选择？\n\n采访嘉宾：\nKevin Roose：《纽约时报》前科技评论员、知名科技作家\nGreg Diamos：英伟达CUDA早期架构师、前百度美国研究院AI研究员\n张璐：Fusion Fund创始人、管理合伙人\nJenny Xiao：Leonis Capital合伙人、前OpenAI研究员\nDeedy Das：Menlo Ventures合伙人\n刘晓笑：硅谷公司法律师、股权架构专家\n\n时间轴：\n00:00 万亿IPO：最强AI背后的Anthropic崛起史\n02:19 百度硅谷实验室：Dario早年看到的那条Scaling Law曲线\n08:29  有效利他主义：GPT背后的研究者集结\n15:15 OpenAI内部分裂：安全之争与七人出走\n23:12 创立Anthropic：PBC组织架构与股权结构\n30:04 Daniela Amodei：商业掌舵人、“通才”与Stripe \n34:15 技术蛰伏与“AI宪法”\n39:31 扩张“地基”：AI红线（RSP）与资本引入\n47:14 Claude 3逆袭，Claude Code引爆增长\n56:33 安全如何变成生意？两个“增长飞轮”\n01:01:14 人类“史无前例”的超级增长\n01:06:05 增速放缓风险与担忧\n01:12:11 算力豪赌：云巨头的“资本循环”\n01:17:02 “布道者”、价值观与信仰\n01:22:24 信仰的裂缝：安全红线松动，五角大楼争议再起\n01:27:15 恐惧也能成为生意？Mythos与安全营销争议\n01:32:10 数据中心的“天才之国”：Dario的AI理想\n01:36:30 万亿IPO之后\n\n【延伸观看】\n\n从技术突破到商业竞争，从创始人的个人理想到资本市场的博弈，每一家科技公司的崛起背后，都有着复杂的抉择与时代机遇。关于各大公司的发展历程，我们之前还做过几期深度视频，感兴趣可以接着看看👇\n\nhttps://www.youtube.com/watch?v=xJUWVxZfNVI\n\nhttps://youtu.be/nuD-P-AFjG0?si=OA9EaqDbtDIPevbg\n\nhttps://youtu.be/nilNLfW7izg?si=D23tPCr6dDcQSmJt\n\nhttps://youtu.be/x2meJPOn9ws?si=5QgBg5RA9zdVPMww\n\n【欢迎加入硅谷101 Discord讨论群】\n👉https://discord.gg/PACWRvyfCm\n\n【往期精彩视频】\nhttps://youtu.be/goiVFy4jqPA?si=eCji7fG1duhIRUih\n\nhttps://youtu.be/1b6qVM0fKbk?si=zjvsRODaG3R2oxyS\n\nhttps://youtu.be/nuD-P-AFjG0?si=3ubP0fN-cy27-Vij\n\nhttps://youtu.be/BmcoQDwdkeM?si=WrLn-34Kv-O6a5Q2\n\nhttps://www.youtube.com/watch?v=nilNLfW7izg\n\nhttps://www.youtube.com/watch?v=tzEWYNQmnmc\n\nhttps://youtu.be/x2meJPOn9ws?si=p4voD9TJW9-M44hm\n\nhttps://youtu.be/svNElhOYajQ?si=vFKE_9M_Onr7yUOf\n\nhttps://youtu.be/cB_X6AImPjQ?si=b5jpZegDdrzAfk9N\n\nhttps://youtu.be/H35nVgNGyo8?si=d4SAJHw4JmfBTPYb\n\nhttps://youtu.be/G-1qbtXJKyQ?si=qiVXq7JGKkDZIQAT\n\nhttps://youtu.be/--ePbkaRwl4?si=mMyZLksZtaocIq66",
+    "channelTitle": "硅谷101",
+    "publishDate": "2026-11-19T06:38:42Z",
+    "duration": "PT1H39M21S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/sYdN4b14rHU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Jenny Wen"
   },
   {
     "id": "JuvEyE7d3E4",
@@ -561,6 +867,40 @@
     "person": "Jiayi Weng"
   },
   {
+    "id": "QdF0hxLBGdI",
+    "company": "openai",
+    "category": "openai",
+    "title": "OpenAI Applied AI, LLM & Forward-Deployed Engineer Interview Questions and Answers",
+    "description": "In this video, we explore essential interview questions and answers for aspiring engineers focusing on OpenAI's applied AI and large language models (LLMs). You'll learn about the fundamentals of LLMs, application design, and advanced systems, equipping you with the knowledge to tackle interviews with confidence.\n0:00 – Introduction\n0:42 – LLM and RAG Fundamentals\n8:41 – Application Design\n16:54 – Advanced LLM Systems\n22:44 – Forward-Deployed Judgment\n32:31 – Like & Share\nThis video provides you with the foundational concepts and practical insights needed for success in OpenAI-related interviews. Don't forget to like, subscribe, and comment below with your thoughts or any questions you may have. Equip yourself with the knowledge on LLM engineering and applied AI to excel in your future career.\n\nAbout Tech by CandiMentor: Tech by CandiMentor is a YouTube channel for technical interview preparation, tech career roadmaps and plain-English technology explainers (data engineering, cloud, SRE, embedded, VLSI, AI and more). We publish interview question series, role comparisons and company interview guides for freshers and working engineers.\n\n#OpenAI #LLM #EngineeringInterview #AppliedAI #TechInterviews #CareerAdvice #AIEngineering #DataScience #MachineLearning #InterviewPreparation #ForwardDeployedEngineer",
+    "channelTitle": "Tech guide by CandiMentor ",
+    "publishDate": "2026-11-17T16:22:12Z",
+    "duration": "PT32M36S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/QdF0hxLBGdI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Jiayi Weng"
+  },
+  {
+    "id": "BZrTCblDgdk",
+    "company": "anthropic",
+    "category": "anthropic",
+    "title": "Paul Krugman and Heather Cox Richardson in Conversation",
+    "description": "This event was recorded live on November 11, 2026.\n\nOne week after the midterm elections, Paul Krugman and Heather Cox Richardson join in a timely conversation. From their unique vantage points as an economist and a historian, who are both now independent commentators with large followings on Substack, Krugman and Richardson weigh in on the state of democracy, politics, the economy, and the free press. With personal insight, they look at how the media landscape in American has shifted away from legacy outlets to alternative forms of commentary, and how these new forms influence the national discussion. Krugman is a Nobel laureate, former New York Times columnist, and research professor of Economics at the CUNY Graduate Center. Richardson is a professor of history at Boston College and author of, most recently, Democracy Awakening.\n\nPresented with the Stone Center on Socio-Economic Inequality.\n\nFor more information about our events, visit: http://www.gc.cuny.edu/public-programs",
+    "channelTitle": "CUNY Graduate Center",
+    "publishDate": "2026-11-17T16:00:43Z",
+    "duration": "PT54M32S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/BZrTCblDgdk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Dario Amodei"
+  },
+  {
     "id": "aSEsh7NW65w",
     "company": "anthropic",
     "category": "anthropic",
@@ -627,6 +967,23 @@
       "height": 720
     },
     "person": "Sam Altman"
+  },
+  {
+    "id": "wo07fmJw0Es",
+    "company": "anthropic",
+    "category": "anthropic",
+    "title": "The Blue Wave Meets AI: What the Midterms Mean for Data Centers | The Real Eisman Playbook Ep 84",
+    "description": "Sign up for The Real Eisman Playbook Premium at http://www.steveeisman.com/\n\nOn episode 84 of The Real Eisman Playbook, Steve Eisman welcomes back Dan Ives of Yorkville and Gil Luria of Davidson the day after the midterms to untangle how the AI narrative has shifted. They also discuss why Google’s slowing search growth was the quarter investors feared, why Anthropic and OpenAI’s slice of the market may shrink, and why CoreWeave is essentially an Nvidia special purpose vehicle. \n\n00:00 - Intro\n01:22 - How the AI Narrative Has Changed\n07:59 - Google Search & Revenue\n13:39 - Oracle, Intel, & AMD\n20:35 - Moats in AI\n30:42 - The SaaSpocalypse\n36:00 - Neoclouds\n42:11 - Apple\n44:43 - Agentic AI\n47:28 - Where We Are Now\n\nSubscribe 👉🏻https://www.youtube.com/@RealEismanPlaybook?sub_confirmation=1\n\nConnect with Steve Eisman and access all things The Real Eisman Playbook:\n🌐 https://linktr.ee/realeismanplaybook\n→ Follow on socials, watch episodes, and get the latest updates — all in one place.\n\nDisclaimer: The financial opinions expressed are for information purposes only. The opinions expressed by the hosts and participants are not an attempt to influence specific trading behavior, investments, or strategies. Past performance does not necessarily predict future outcomes. No specific results or profits are assured when relying on this content.\n\nBefore making any investment or trade, evaluate its suitability for your circumstances and consider consulting your own financial or investment advisor. The financial products discussed in ‘The Eisman Playbook' carry a high level of risk and may not be appropriate for many investors. If you have uncertainties, it's advisable to seek professional advice. Remember that trading involves a risk to your capital, so only invest money you can afford to lose. Derivatives are unsuitable for all investors and involve the risk of losing more than the amount originally deposited and any profit you might have made. This communication is not a recommendation or offer to buy, sell, or retain any specific investment or service.\n\nCopyright ©2026 Steve Eisman\n\n#wallstreet #finance #businessnews #investing #businesspodcast #investment #financepodcast #stockmarket #ai #artificialintelligence #ai #artificialintelligence",
+    "channelTitle": "Steve Eisman",
+    "publishDate": "2026-11-16T17:00:20Z",
+    "duration": "PT52M53S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/wo07fmJw0Es/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Dario Amodei"
   },
   {
     "id": "CweOG3HrCA0",
@@ -884,6 +1241,23 @@
     "person": "Romain Huet"
   },
   {
+    "id": "m08js2QrYLk",
+    "company": "openai",
+    "category": "openai",
+    "title": "Keynote Fireside Chat: Building Athlete Media 2.0 at PlayersTV",
+    "description": "Today’s sports fans are increasingly looking to follow athletes beyond live games and teams and connect with them on a more individual, influencer, day-to-day level. For athletes, this means sharing more of their lifestyles and cultivating and capitalizing on their personal brands. For streamers, this means creating and distributing engaging content from docs to reality TV to health and wellness and more. PlayersTV, a full-service, 360° distribution ecosystem built on ownership-level partnerships with athletes, may be the first channel to approach athlete-centric content as a genre unto itself like cooking or kids & family or anime. It targets fans who want to “follow athletes at a higher clip,” according to PlayersTV co-founder Collin Castellaw. In this exclusive keynote fireside chat, Castellaw discussed the platform’s content and monetization strategy and how PlayersTV sees and aims to define the future of athlete media.\n\nModerator:\nSteve Nathans-Kelly, VP & Editor-in-Chief, Streaming Media\n\nSpeaker:\nCollin Castellaw, Co-Founder, PlayersTV",
+    "channelTitle": "Streaming Media",
+    "publishDate": "2026-11-11T21:09:32Z",
+    "duration": "PT37M43S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/m08js2QrYLk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Jiayi Weng"
+  },
+  {
     "id": "L48B2mMdV24",
     "company": "anthropic",
     "category": "anthropic",
@@ -935,6 +1309,23 @@
     "person": "Jenny Wen"
   },
   {
+    "id": "xuoYCRxqffY",
+    "company": "openai",
+    "category": "openai",
+    "title": "Sam Altman: The UNTHINKABLE's About to Happen to OpenAI",
+    "description": "Sam Altman: The UNTHINKABLE's About to Happen to OpenAI\n\nYou open ChatGPT the way you'd open any app. You type, it answers, and somewhere behind that little text box sits the company that started the entire artificial intelligence race. The company everyone else was chasing. That's the picture in your head. And here's what makes it so hard to let go of. For almost four years, it was completely true. But in September of 2026, the man who runs that company sat down for an interview and said something nobody expected from him. Slow down. Not us, not this year, not yet. So the question stops being whether OpenAI is winning. The question becomes something much stranger. Is OpenAI choosing to slow down, or is something forcing its hand?",
+    "channelTitle": "Tech Meets East",
+    "publishDate": "2026-11-11T00:30:36Z",
+    "duration": "PT27M21S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/xuoYCRxqffY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Sam Altman"
+  },
+  {
     "id": "bm79R9EIR_c",
     "company": "anthropic",
     "category": "anthropic",
@@ -980,6 +1371,23 @@
     "platform": "youtube",
     "thumbnail": {
       "url": "https://i.ytimg.com/vi/l9CvFVBKUuo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Jiayi Weng"
+  },
+  {
+    "id": "Flu2PFxGzoU",
+    "company": "openai",
+    "category": "openai",
+    "title": "AI Agents in the Real World: CloudForce Fireside Chat",
+    "description": "Dave Smith, Founder & CEO of Tekscape, in a fireside chat with Lyndsey Hoffman of Microsoft at the Americas CloudForce Summit: how partners move from reselling licenses to building AI agents that run real business processes, what \"eating our own cooking\" taught us, and when to use MCP versus an API.\n\nBook a Free AI Session: https://tekscape.ai\n\n0:00 Intro\n0:53 Fireside chat opens\n2:59 Curiosity and the tinkerer mindset\n5:16 The \"aha moment\" with AI\n7:23 Partners become process builders\n10:43 Connecting agents to every app in the business\n14:35 How distribution and partner models change\n17:15 Running agents on our own operations first\n18:24 Hiring builders, not just engineers\n19:01 Top tips to get started\n21:09 Audience Q&A\n26:00 MCP vs API\n27:10 Wrap-up\n\n#AIagents #CopilotStudio #MCP",
+    "channelTitle": "Tekscape",
+    "publishDate": "2026-11-09T18:06:50Z",
+    "duration": "PT27M37S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/Flu2PFxGzoU/maxresdefault.jpg",
       "width": 1280,
       "height": 720
     },
@@ -1392,6 +1800,40 @@
       "height": 720
     },
     "person": "Kevin Weil"
+  },
+  {
+    "id": "LM7JQ_oPsGE",
+    "company": "openai",
+    "category": "openai",
+    "title": "💥 WAS IST DAS BITTE FÜR EIN TYP?! 🚩🤯 | Der Promihof #3+4",
+    "description": "🔥 **DIREKT ESKALATION AUF DEM PROMIHOF!** 🔥\n\n📺 Alle Folgen von DER PROMIHOF bei RTL+:  \nhttps://shorturl.at/KxfUc\n\n🎙️ **Cringe’N’Cream – unser Podcast:**  \nhttps://open.spotify.com/show/6PYqltcSl2BFlAoy5g71TW?si=85188443c738423b\n\n🚨 **DER PROMIHOF 2026 – FOLGE 3+4 🚨\n\nNeues Format, neue Promis und schon in den ersten Folgen fliegen ordentlich die Fetzen! 💥🐴\n\nWillkommen auf dem Promihof! Zwischen Eseln, Heuballen und Bauernhof-Idylle dauert es nicht lange, bis die Stimmung komplett kippt. 😳\n\n🔥 **Christina Dimitriou rastet völlig aus!** Es wird geschrien, beleidigt und sogar die Familie wird mit in den Streit gezogen. Und das alles direkt zum Auftakt!\n\nWas eigentlich nach einem entspannten Bauernhof-Abenteuer klingt, entwickelt sich innerhalb kürzester Zeit zum absoluten Reality-Wahnsinn. 😂\n\n👉 In meiner Reaction zu Folge 1 und 2 gibt's die ersten Eskalationen, jede Menge Fremdscham, meine ungefilterte Meinung und natürlich ganz viel Trash-TV-Gold!\n\n💬 **EURE MEINUNG IST GEFRAGT!**\nWie gefällt euch DER PROMIHOF bisher? Ist das der nächste große Reality-Hit oder schon jetzt kompletter Wahnsinn? Schreibt's in die Kommentare! 👇\n\n❤️ Wenn euch meine Reactions gefallen, lasst gerne ein Like da und abonniert den Kanal, damit ihr keine Folge verpasst!\n\n📱 **MEHR VON CARBIBI:**\nInstagram: https://www.instagram.com/carbibi_\n\n🧠 Alle Aussagen und Reaktionen in diesem Video spiegeln ausschließlich meine persönliche Meinung und Interpretation der gezeigten Ereignisse wider.\n\n#DerPromihof #Promihof2026 #ChristinaDimitriou #RealityTV #Carbibi #RTLPlus",
+    "channelTitle": "Carbibi",
+    "publishDate": "2026-11-02T07:00:01Z",
+    "duration": "PT35M6S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/LM7JQ_oPsGE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Kevin Weil"
+  },
+  {
+    "id": "hUxWV3tPzSU",
+    "company": "cursor",
+    "category": "cursor",
+    "title": "AI 時代「大者恆大」，中小企業還剩多少生存空間？｜智慧方案執行長 Albert Chen【塞掐 Side Chat】E430",
+    "description": "*有 CC 字幕，可以在畫面右下角選項開啟*\n同步上架各大 Podcast 平台，趕快追蹤起來：https://open.firstory.me/user/sidechat/platforms\n\n企業買得起 AI 工具，導入卻常卡在人：老闆喊口號、員工偷偷用、老師傅怕教會 AI 就被取代。\n\n本集塞掐邀請到智慧方案共同創辦人暨執行長 Albert。他 2000 年創辦嚮網科技，做出優仕網與愛逛街，2017 年被 LINE 收購。2024 年成立智慧方案，用 AI agent 把老師傅的經驗做成系統，兩年導入超過 200 家企業，正職只有 10 人。\n\n為什麼他只賣 seat、不賺 token？同一套工具，為什麼有的公司會擴散，有的人卻私藏？當 AI 工具人人都買得到，企業之間的差距會拉開在哪裡？\n\n本集來聊：\n- 00:00 本集精彩預告\n- 02:28 把老師傅的經驗變成數位分身？AI agent 走進工廠\n- 12:06 2024 年二度創業的動機，AI 時代只要賣得出去就做得出來？\n- 18:17 一個季度就找到 PMF，二度創業快在哪？\n- 24:21 前年的 Claude 3.5 就做得到？紡織 Tech Pack 實測\n- 31:14 組織文化與 AI 在企業內的擴散\n- 39:16 有了 AI 之後反而更忙，怎麼應對導入的阻力\n- 48:02 從「實體」投影片到 AI 製作簡報\n- 51:42 公司現場轉型的速度樂觀嗎？三到五年後的大廠與小廠差距\n- 01:00:07 Albert 管理數百個 AI agent 的方式\n\n－－\n\n🎙️ *Podcast《塞掐 Side Chat》給你最新科技趨勢！*\n每週一 1245 深入訪談大人物\n歡迎上各大 Podcast 平台收聽 🔗 https://open.firstory.me/user/sidechat/platforms\n\n喜歡我們的 Podcast 塞掐 Side Chat 嗎？有什麼想法歡迎來信、來訊跟我們說！\n也可以透過 INSIDE 硬塞的 Facebook、Instagram、YouTube 留言給我們。\n\n#AIAgent #AI導入 #企業AI #製造業 #傳產轉型 #紡織業 #數位轉型 #EgentHub #智慧方案 #愛逛街 #優仕網 #Claude #新創 #創業 #科技新聞 #塞掐Podcast #塞掐SideChat",
+    "channelTitle": "INSIDE 硬塞的網路趨勢觀察",
+    "publishDate": "2026-11-02T04:45:10Z",
+    "duration": "PT1H9M29S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/hUxWV3tPzSU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Ryo Lu"
   },
   {
     "id": "4P4fZJM1bfg",
@@ -2703,6 +3145,23 @@
     "person": "Romain Huet"
   },
   {
+    "id": "v9cBKlblzHo",
+    "company": "openai",
+    "category": "openai",
+    "title": "AppsFlyer x OpenAI: Measuring Marketing's Next Era",
+    "description": "Marketing measurement is entering a new era, and it's being shaped by AI platforms as much as ad platforms.\n\nIn this fireside chat, recorded live on the Innovation Stage at DMEXCO 2026 in Cologne, AppsFlyer's Alexia Nakad sits down with OpenAI's David Dugan to unpack what AI means for how brands measure marketing performance — and what \"the next era\" actually looks like in practice.\n\nWhat's covered:\n- Why traditional measurement models are struggling to keep pace with AI-driven consumer behavior\n- How OpenAI thinks about advertising and measurement as AI reshapes discovery and intent\n- What marketing leaders should be building toward as the next era of measurement takes shape\n- Where agentic AI fits into campaign optimization and attribution\n- How AppsFlyer and OpenAI see measurement and AI platforms working together going forward\n\nGuest bios:\nAlexia Nakad is General Manager, EMEA West at AppsFlyer, where she leads the region's go-to-market strategy and helps brands connect marketing measurement to real business growth.\nDavid Dugan is Head of Global Ads Solutions at OpenAI, focused on how advertising and measurement evolve as AI changes how people discover and engage with brands.\n\n⏱️ CHAPTERS\n0:00 Introduction\n0:39 Introduction to OpenAI and AppsFlyer\n4:17 ChatGPT Ads Experience and Principles\n8:46 Differences From Search and Social\n11:37 Proof Points and Measurement\n16:44 Ecosystem and Third-Party Metrics\n21:32 Germany Market and Call to Action\n\nWant to see how AppsFlyer helps you measure growth in the age of AI?\nRequest a demo: appsflyer.com/request-demo\n\nAbout AppsFlyer\nAppsFlyer is the Modern Marketing Cloud, measuring 100,000+ apps and trusted by 15,000+ brands to turn fragmented data into confident, measurable growth.\n🔗 appsflyer.com\n📩 Request a demo: appsflyer.com/request-demo\n▶️ Subscribe for weekly mobile marketing insights\n\n#MarketingMeasurement #AppsFlyer #AIinMarketing",
+    "channelTitle": "AppsFlyer",
+    "publishDate": "2026-10-12T07:20:06Z",
+    "duration": "PT24M1S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/v9cBKlblzHo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Miqdad Jaffer"
+  },
+  {
     "id": "qJtcEDc_WJU",
     "company": "anthropic",
     "category": "anthropic",
@@ -3109,6 +3568,23 @@
       "height": 720
     },
     "person": "Daniela Amodei"
+  },
+  {
+    "id": "Hwafj5ONup0",
+    "company": "openai",
+    "category": "openai",
+    "title": "Alteryx Executive Fireside Chat Session 3",
+    "description": "Analytics has evolved from supporting decisions to helping shape business transformation.\n\nJoe Marruchella, VP Professional Services, and Michael Kuhl, VP of Customer Success at Alteryx discuss how leading organizations are using analytics and AI to create lasting business value and drive transformation across the enterprise.\n\nTogether, they explore what separates successful organizations from those still struggling to scale their analytics investments, including: \n\nHow analytics is driving enterprise transformation\nMoving from individual use cases to organizational impact\nCreating sustainable value through analytics and AI\nLessons learned from customer transformation journeys",
+    "channelTitle": "Alteryx",
+    "publishDate": "2026-10-05T15:48:42Z",
+    "duration": "PT29M9S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/Hwafj5ONup0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Miqdad Jaffer"
   },
   {
     "id": "lZe6Pf1E0zY",
@@ -9977,6 +10453,23 @@
       "height": 720
     },
     "person": "Jiayi Weng"
+  },
+  {
+    "id": "5w5ABzzW4s4",
+    "company": "google",
+    "category": "google",
+    "title": "Sebastian Rogers: 🚩 1st Interview of Katie & Chris Proudfoot that We Never Knew Existed!",
+    "description": "Sebastian Rogers, reported missing February 26, 2024, remains missing and the investigation is ongoing. No major new developments or arrests reported in 2026 so far.\n\n\"Today, I sat down with Sebastian Roger's mother and stepfather about the current investigation after 15-year-old Sebastian Rogers has been missing for 11 days. Katie and Chris Proudfoot did not want to show their faces because they say they were too emotional. Earlier this week, I interviewed Sebastian's biological father, Seth Rogers. Follow my page to stay updated with this investigation.\"\n\n🚩 1st Interview 🚩 Katie & Chris Proudfoot #MissingTeen #SebastianRogers #AMBERALERT #TN #katieproudfoot #chrisproudfoot \n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/4644630203858944\n\nGet vidIQ to grow your channel faster! 🚀\nhttps://vidiq.com/guiltyofcrimebyj\n\nhttps://buymeacoffee.com/guiltyofcrime\nSupport CrimeCon 2026\n\nhttps://vidiq.com/guiltyofcrime\n\nhttps://www.youtube.com/playlist?list=PLO9OiPEuE_y6-DEI86zRM18QBm-vncdfV\nSebastian Rogers Playlist\n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/4644630203858944",
+    "channelTitle": "Guilty Of Crime",
+    "publishDate": "2026-01-31T03:24:44Z",
+    "duration": "PT3H35S",
+    "platform": "youtube",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/5w5ABzzW4s4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "person": "Sebastian Borgeaud"
   },
   {
     "id": "87Pm0SGTtN8",
